@@ -1,0 +1,5 @@
+outcome,model,AUC_top_decile,precision_top5,lift_top5,precision_top10,lift_top10,precision_top20,lift_top20
+sales_growth,Controls only,0.5917,0.2634,2.6333,0.2117,2.1163,0.1688,1.6878
+sales_growth,Full model (with SCI),0.5997,0.2841,2.8401,0.2256,2.2556,0.1752,1.7511
+emp_growth,Controls only,0.6249,0.2838,2.8372,0.2405,2.4051,0.189,1.8896
+emp_growth,Full model (with SCI),0.6337,0.3004,3.0041,0.2448,2.4478,0.1947,1.9471

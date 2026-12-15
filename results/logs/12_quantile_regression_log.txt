@@ -1,0 +1,14 @@
+sales_growth | q=0.10 | N=181,909 | supplier=-0.0266*  internal=-0.0059   customer=-0.0073*  digital=+0.0254*
+sales_growth | q=0.25 | N=181,909 | supplier=-0.0172*  internal=+0.0072*  customer=-0.0035*  digital=+0.0094*
+sales_growth | q=0.50 | N=181,909 | supplier=-0.0029*  internal=+0.0239*  customer=+0.0018*  digital=+0.0029*
+sales_growth | q=0.75 | N=181,909 | supplier=+0.0022   internal=+0.0473*  customer=+0.0075*  digital=+0.0021 
+sales_growth | q=0.90 | N=181,909 | supplier=+0.0105*  internal=+0.0619*  customer=+0.0160*  digital=-0.0140*
+sales_growth | OLS mean | supplier=-0.0058*  internal=+0.0287*  customer=+0.0048*  digital=+0.0041*
+emp_growth | q=0.10 | N=202,354 | supplier=-0.0206*  internal=-0.0166*  customer=-0.0027*  digital=+0.0037*
+emp_growth | q=0.25 | N=202,354 | supplier=-0.0086*  internal=+0.0004   customer=-0.0018*  digital=+0.0031*
+emp_growth | q=0.50 | N=202,354 | supplier=+0.0011   internal=+0.0126*  customer=-0.0002   digital=+0.0000 
+emp_growth | q=0.75 | N=202,354 | supplier=+0.0070*  internal=+0.0429*  customer=-0.0003   digital=-0.0026*
+emp_growth | q=0.90 | N=202,354 | supplier=+0.0130*  internal=+0.0580*  customer=-0.0010   digital=-0.0072*
+emp_growth | OLS mean | supplier=-0.0010   internal=+0.0202*  customer=-0.0013   digital=-0.0006 
+
+Saved results/table17_quantile_regression.csv and results/figures/fig_quantile_*.png  (* = p<0.05)

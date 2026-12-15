@@ -1,0 +1,75 @@
+done: sales_growth
+done: emp_growth
+
+(7) Construct-level SHAP:
+      outcome construct  mean_abs_SHAP  share_pct
+sales_growth  Supplier         0.0101  11.355500
+sales_growth  Internal         0.0200  22.389000
+sales_growth  Customer         0.0058   6.504500
+sales_growth   Digital         0.0072   8.024900
+sales_growth  Controls         0.0462  51.726200
+  emp_growth  Supplier         0.0065   8.049700
+  emp_growth  Internal         0.0129  16.027399
+  emp_growth  Customer         0.0036   4.425700
+  emp_growth   Digital         0.0055   6.894800
+  emp_growth  Controls         0.0519  64.602303
+
+(1) Construct interactions:
+      outcome                pair  mean_abs_interaction
+sales_growth Supplier x Supplier               0.00203
+sales_growth Internal x Supplier               0.00433
+sales_growth Internal x Internal               0.00310
+sales_growth Customer x Supplier               0.00281
+sales_growth Customer x Internal               0.00223
+sales_growth Customer x Customer               0.00000
+sales_growth  Customer x Digital               0.00168
+sales_growth  Digital x Supplier               0.00246
+sales_growth  Digital x Internal               0.00322
+sales_growth   Digital x Digital               0.00036
+  emp_growth Supplier x Supplier               0.00124
+  emp_growth Internal x Supplier               0.00346
+  emp_growth Internal x Internal               0.00230
+  emp_growth Customer x Supplier               0.00193
+  emp_growth Customer x Internal               0.00158
+  emp_growth Customer x Customer               0.00000
+  emp_growth  Customer x Digital               0.00077
+  emp_growth  Digital x Supplier               0.00218
+  emp_growth  Digital x Internal               0.00231
+  emp_growth   Digital x Digital               0.00111
+
+(1) Top 12 item-pair interactions per outcome:
+emp_growth
+   outcome   feature_1   feature_2 block_1  block_2  mean_abs_interaction
+emp_growth      ln_age        year Control  Control               0.00751
+emp_growth     ln_size      ln_age Control  Control               0.00671
+emp_growth     ln_size        year Control  Control               0.00565
+emp_growth      ln_age region_code Control  Control               0.00515
+emp_growth     ln_size region_code Control  Control               0.00448
+emp_growth      ln_age          h1 Control Internal               0.00414
+emp_growth     ln_size        c22a Control  Digital               0.00413
+emp_growth     ln_size sector_code Control  Control               0.00389
+emp_growth      ln_age    fi_share Control Supplier               0.00352
+emp_growth sector_code        year Control  Control               0.00324
+emp_growth        year          h1 Control Internal               0.00286
+emp_growth     ln_size    fi_share Control Supplier               0.00281
+sales_growth
+     outcome   feature_1   feature_2 block_1  block_2  mean_abs_interaction
+sales_growth      ln_age region_code Control  Control               0.00543
+sales_growth     ln_size      ln_age Control  Control               0.00488
+sales_growth sector_code        year Control  Control               0.00473
+sales_growth      ln_age    fi_share Control Supplier               0.00464
+sales_growth     ln_size        year Control  Control               0.00401
+sales_growth      ln_age        year Control  Control               0.00398
+sales_growth      ln_age sector_code Control  Control               0.00388
+sales_growth      ln_age         l10 Control Internal               0.00383
+sales_growth      ln_age        c22a Control  Digital               0.00378
+sales_growth      ln_age          h1 Control Internal               0.00376
+sales_growth sector_code region_code Control  Control               0.00360
+sales_growth     ln_size region_code Control  Control               0.00355
+
+(5) Targeting high-growth firms (top decile):
+      outcome                 model  AUC_top_decile  precision_top5  lift_top5  precision_top10  lift_top10  precision_top20  lift_top20
+sales_growth         Controls only          0.5917          0.2634     2.6333           0.2117      2.1163           0.1688      1.6878
+sales_growth Full model (with SCI)          0.5997          0.2841     2.8401           0.2256      2.2556           0.1752      1.7511
+  emp_growth         Controls only          0.6249          0.2838     2.8372           0.2405      2.4051           0.1890      1.8896
+  emp_growth Full model (with SCI)          0.6337          0.3004     3.0041           0.2448      2.4478           0.1947      1.9471

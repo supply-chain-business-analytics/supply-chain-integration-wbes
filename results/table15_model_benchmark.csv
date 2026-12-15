@@ -1,0 +1,13 @@
+outcome,model,R2,RMSE,MAE,AUC_top_decile
+sales_growth,Baseline (training mean),-0.0,0.47732,0.30686,0.5
+sales_growth,Linear regression (OLS),0.01242,0.47435,0.30571,0.5953
+sales_growth,Random forest,0.02046,0.47242,0.30373,0.60054
+sales_growth,LightGBM,0.02163,0.47213,0.30316,0.60121
+sales_growth,XGBoost (controls only),0.01814,0.47297,0.30435,0.59173
+sales_growth,"XGBoost (full, with SCI)",0.02146,0.47217,0.30347,0.59972
+emp_growth,Baseline (training mean),-7e-05,0.32734,0.20883,0.5
+emp_growth,Linear regression (OLS),0.02941,0.32248,0.20765,0.6188
+emp_growth,Random forest,0.04762,0.31944,0.20446,0.62602
+emp_growth,LightGBM,0.06132,0.31713,0.2035,0.6355
+emp_growth,XGBoost (controls only),0.05268,0.31859,0.20443,0.62486
+emp_growth,"XGBoost (full, with SCI)",0.05843,0.31762,0.20377,0.63366

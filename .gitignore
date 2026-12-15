@@ -1,14 +1,10 @@
-# Licensed World Bank data - never commit
 data/
-*.zip
-*.dta
-*.parquet
-
-# Local environments
 pylibs/
 .venv/
 __pycache__/
-
-# macOS
 .DS_Store
 ._*
+*.zip
+*.dta
+*.parquet
+FARE-Dengue_TRIPOD-AI_Checklist.pdf

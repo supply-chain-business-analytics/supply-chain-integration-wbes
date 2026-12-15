@@ -1,0 +1,21 @@
+outcome,pair,mean_abs_interaction
+sales_growth,Supplier x Supplier,0.00203
+sales_growth,Internal x Supplier,0.00433
+sales_growth,Internal x Internal,0.0031
+sales_growth,Customer x Supplier,0.00281
+sales_growth,Customer x Internal,0.00223
+sales_growth,Customer x Customer,0.0
+sales_growth,Customer x Digital,0.00168
+sales_growth,Digital x Supplier,0.00246
+sales_growth,Digital x Internal,0.00322
+sales_growth,Digital x Digital,0.00036
+emp_growth,Supplier x Supplier,0.00124
+emp_growth,Internal x Supplier,0.00346
+emp_growth,Internal x Internal,0.0023
+emp_growth,Customer x Supplier,0.00193
+emp_growth,Customer x Internal,0.00158
+emp_growth,Customer x Customer,0.0
+emp_growth,Customer x Digital,0.00077
+emp_growth,Digital x Supplier,0.00218
+emp_growth,Digital x Internal,0.00231
+emp_growth,Digital x Digital,0.00111

@@ -1,0 +1,81 @@
+sales_growth: stability seed 1 done
+sales_growth: stability seed 2 done
+sales_growth: stability seed 3 done
+sales_growth: stability seed 4 done
+sales_growth: stability seed 5 done
+sales_growth: Baseline (training mean) R2=-0.0000
+sales_growth: Linear regression (OLS) R2=0.0124
+sales_growth: Random forest R2=0.0205
+sales_growth: LightGBM R2=0.0216
+sales_growth: XGBoost (controls only) R2=0.0181
+sales_growth: XGBoost (full, with SCI) R2=0.0215
+emp_growth: stability seed 1 done
+emp_growth: stability seed 2 done
+emp_growth: stability seed 3 done
+emp_growth: stability seed 4 done
+emp_growth: stability seed 5 done
+emp_growth: Baseline (training mean) R2=-0.0001
+emp_growth: Linear regression (OLS) R2=0.0294
+emp_growth: Random forest R2=0.0476
+emp_growth: LightGBM R2=0.0613
+emp_growth: XGBoost (controls only) R2=0.0527
+emp_growth: XGBoost (full, with SCI) R2=0.0584
+
+(2) SHAP stability - top 12 features by mean importance:
+emp_growth | mean Spearman rho between runs = 0.985
+    feature    block  mean_abs_SHAP  cv_pct  mean_rank  min_rank  max_rank
+     ln_age  Control         0.0421  1.1461        1.0       1.0       1.0
+    ln_size  Control         0.0339  0.8256        2.0       2.0       2.0
+       year  Control         0.0105  1.9616        3.0       3.0       3.0
+sector_code  Control         0.0096  3.5351        4.0       4.0       4.0
+         h1 Internal         0.0078  4.1204        5.0       5.0       5.0
+        l10 Internal         0.0059  7.9029        6.2       6.0       7.0
+region_code  Control         0.0055  4.1722        7.0       6.0       8.0
+       c22a  Digital         0.0051  8.9717        8.2       7.0       9.0
+         b8 Internal         0.0047  6.2760        9.2       8.0      11.0
+   fi_share Supplier         0.0044  5.4585       10.2       9.0      12.0
+        b2b  Control         0.0041  2.8704       11.0      10.0      12.0
+         h5 Internal         0.0040 10.5031       11.2       9.0      12.0
+sales_growth | mean Spearman rho between runs = 0.949
+    feature    block  mean_abs_SHAP    cv_pct  mean_rank  min_rank  max_rank
+     ln_age  Control         0.0355  1.983800        1.0       1.0       1.0
+    ln_size  Control         0.0132  4.884800        2.0       2.0       2.0
+         h1 Internal         0.0103  4.208500        3.2       3.0       4.0
+        l10 Internal         0.0095  2.597800        4.4       4.0       5.0
+       year  Control         0.0094  8.932100        4.4       3.0       5.0
+sector_code  Control         0.0083  8.032000        6.0       6.0       6.0
+   fi_share Supplier         0.0072  7.861900        7.4       7.0       8.0
+         h5 Internal         0.0062 11.258500        9.4       7.0      12.0
+region_code  Control         0.0060  5.418000        9.2       8.0      10.0
+       c22b  Digital         0.0056 20.795200       12.4       8.0      15.0
+       c22a  Digital         0.0053 28.960899       11.8       7.0      16.0
+         h8 Internal         0.0053 14.387700       11.4       9.0      15.0
+
+(2) Construct share across seeds (mean, sd):
+                             mean   std    min    max
+outcome      construct                               
+emp_growth   Customer    4.380000  0.11   4.26   4.52
+             Digital     7.050000  0.50   6.32   7.43
+             Internal   15.760000  0.55  14.85  16.33
+             Supplier    8.310000  0.09   8.22   8.46
+sales_growth Customer    6.340000  0.48   5.94   7.01
+             Digital     8.570000  1.36   6.88   9.80
+             Internal   22.610001  0.66  21.83  23.33
+             Supplier   11.820000  0.26  11.42  12.10
+
+(6) Benchmark:
+      outcome                    model      R2   RMSE    MAE  AUC_top_decile
+sales_growth Baseline (training mean) -0.0000 0.4773 0.3069          0.5000
+sales_growth  Linear regression (OLS)  0.0124 0.4743 0.3057          0.5953
+sales_growth            Random forest  0.0205 0.4724 0.3037          0.6005
+sales_growth                 LightGBM  0.0216 0.4721 0.3032          0.6012
+sales_growth  XGBoost (controls only)  0.0181 0.4730 0.3044          0.5917
+sales_growth XGBoost (full, with SCI)  0.0215 0.4722 0.3035          0.5997
+  emp_growth Baseline (training mean) -0.0001 0.3273 0.2088          0.5000
+  emp_growth  Linear regression (OLS)  0.0294 0.3225 0.2076          0.6188
+  emp_growth            Random forest  0.0476 0.3194 0.2045          0.6260
+  emp_growth                 LightGBM  0.0613 0.3171 0.2035          0.6355
+  emp_growth  XGBoost (controls only)  0.0527 0.3186 0.2044          0.6249
+  emp_growth XGBoost (full, with SCI)  0.0584 0.3176 0.2038          0.6337
+
+(6) Calibration slope: {'emp_growth': 0.954, 'sales_growth': 0.858}

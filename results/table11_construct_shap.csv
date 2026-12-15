@@ -1,0 +1,11 @@
+outcome,construct,mean_abs_SHAP,share_pct
+sales_growth,Supplier,0.01014,11.35546
+sales_growth,Internal,0.01998,22.38899
+sales_growth,Customer,0.00581,6.50447
+sales_growth,Digital,0.00716,8.02493
+sales_growth,Controls,0.04617,51.72616
+emp_growth,Supplier,0.00647,8.04974
+emp_growth,Internal,0.01288,16.02737
+emp_growth,Customer,0.00356,4.42574
+emp_growth,Digital,0.00554,6.89484
+emp_growth,Controls,0.05194,64.60231
