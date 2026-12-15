@@ -1,4 +1,4 @@
-# Does Supply Chain Integration Pay Off? Explainable Machine Learning Evidence from Firms in 160+ Economies
+# When Does Supply Chain Integration Pay Off? Capability Sequencing and Firm Growth: Explainable Machine Learning Evidence from 181 Economies
 
 Replication code and aggregate outputs for the manuscript by **Waheduz Zaman** (United Group, Dhaka, Bangladesh) and **Md Abu Sufian** (University of East London, UK).
 
@@ -64,4 +64,4 @@ Python 3.12; random seed 42; runtime about 30–45 minutes on a laptop CPU.
 Code: MIT. Data: World Bank Enterprise Surveys terms of use.
 
 ## Citation
-Zaman, W., & Sufian, M. A. (2026). Does supply chain integration pay off? Explainable machine learning evidence from firms in 160+ economies. Manuscript under preparation.
+Zaman, W., & Sufian, M. A. (2026). When does supply chain integration pay off? Capability sequencing and firm growth: Explainable machine learning evidence from 181 economies. Manuscript under preparation.
