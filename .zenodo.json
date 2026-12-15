@@ -1,0 +1,27 @@
+{
+  "title": "Replication code for: When Does Supply Chain Integration Pay Off? Capability Sequencing and Firm Growth: Explainable Machine Learning Evidence from 181 Economies",
+  "upload_type": "software",
+  "description": "Python scripts (01-12) and aggregate outputs (tables, figures, logs) reproducing all analyses in the manuscript. The analysis uses the World Bank Enterprise Surveys Combined Standardized Surveys Database (292,314 establishments, 181 economies, 2006-2026) to study supply chain integration and firm growth with survey-weighted fixed-effects regressions, XGBoost with SHAP explanations, ablation tests, heterogeneity analyses, SHAP interactions, targeting, stability, benchmarking, calibration and quantile regressions. The licensed WBES microdata are not included and must be obtained from https://www.enterprisesurveys.org.",
+  "creators": [
+    {
+      "name": "Zaman, Waheduz",
+      "affiliation": "Supply Chain Department, United Group, Dhaka, Bangladesh"
+    },
+    {
+      "name": "Sufian, Md Abu",
+      "affiliation": "School of Architecture, Computing and Engineering, University of East London, London, UK",
+      "orcid": "0009-0007-3503-6942"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "supply chain integration",
+    "business analytics",
+    "explainable machine learning",
+    "SHAP",
+    "XGBoost",
+    "firm growth",
+    "World Bank Enterprise Surveys"
+  ]
+}
