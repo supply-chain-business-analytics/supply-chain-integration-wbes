@@ -1,0 +1,642 @@
+variable,label
+idstd,WEB STD firm id
+country,
+region,ECA
+sample,Dummy equal 1 for the latest survey in each economy
+wt,
+wt_BR,Follow-up: Weight according to median eligibility
+wt_rs,CONTROL: re-scaled ES survey weights
+stra_sector,"Sector based on d1a2, grouped as per stratification sector"
+sector_MS,Sector: Manufacturing or Services
+size,
+size_num,Size
+a3ax,"Sampling Region, string"
+isic_v4,ISIC code (Rev. 4.0)
+isic_v3_1,ISIC code (Rev. 3.1)
+a6b,Screener Size
+a6c,Screener Size
+a6c_BR,Follow-up: Screener Size
+a7,Establishment Is Part Of A Large Firm
+a7_BR,Follow-up: Establishment part of a multi-establishment Firm?
+a7a,Number Of Establishments In The Firm
+a7a_BR,Follow-up: Number of Establishments In The Firm
+a7c,Does This Headquarters Location Engage In Production or Sales At This Location?
+a7c_BR,Follow-up: Does This Headquarters Location Engage In Production or Sales At This
+a8,Type Of Establishment
+a8a,Type Of Establishment
+a9,Establishment's Financial Statements Prepared Separately from HQ Statements
+a9_BR,Follow-up: Establishment'S Financial Statements Prepared Separately From Hq Stat
+a10,Establishment's Financial Statements Separate from Other Establishments
+a11,"If HQ, Financial Statements Independent Of The Rest Of Establishment"
+a11_BR,"Follow-up: If Hq, Financial Statements Independent of The Rest of Establishment"
+a11a, Number of establishments included in the financial statements kept in HQ
+a14d,Day
+a14d_BR,Follow-up: Day
+a14h,Hour
+a14h_BR,Follow-up: Hour
+a14m,Month
+a14m_BR,Follow-up: Month
+a14min,Minutes
+a14min_BR,Follow-up: Minutes
+a14y,Year
+a14y_BR,Follow-up: Year
+a15d,Day
+a15d_BR,Follow-up: Day
+a15h,Hour
+a15h_BR,Follow-up: Hour
+a15m,Month
+a15m_BR,Follow-up: Month
+a15min,Minutes
+a15min_BR,Follow-up: Minutes
+a15y,Year
+a15y_BR,Follow-up: Year
+a16,Perception Of The Questions Regarding Opinions And Perceptions
+a16_BR,Follow-up: Perception of The Questions Regarding Opinions And Perceptions
+a17,Responses To The Questions About Figures Are…
+a17_BR,Follow-up: Responses To The Questions About Figures Areâ€¦
+a18,This Questionnaire Was Completed In:
+a18_BR,Follow-up: This Questionnaire Was Completed In:
+a19h,"If Option 2 Or 3 In A.18, Estimate Duration Of The Whole Interview: Hours"
+a19h_BR,"Follow-up: If Option 2 or 3 In A.18, Estimate Duration of The Whole Interview: H"
+a19min,"if option 2 or 3 in a.18, estimate duration of the whole interview:minutes"
+a20dstart,Day when the fiscal year begins
+a20mstart,Month when the fiscal year begins
+a20yend,Year when the fiscal year ends
+a20ystart,Year when the fiscal year begins
+b1,Legal Status of the Firm
+b1x,Other (Specify)
+b2a,"% owned by Private Domestic Individuals, Companies Or Organizations"
+b2b,"% owned by Private Foreign Individuals, Companies Or Organizations"
+b2c,% owned by Government/State
+b2d,% owned by Other
+b3,What Percentage Of This Firm Does The Largest Owner(s) Own?
+b3a,Gender Of Firm Owners
+b4,"B4. Amongst the owners of the firm, are there any females?"
+b4a,B4A. What percentage of the firm is owned by females?
+b4a_cat,
+b5,Year Establishment Began Operations
+b6,Number Of Full-Time Employees Of The Establishment When It Started Operations
+b6a,Was Establishment Formally Registered When It Began Operations?
+b6b,In What Year Was This Establishment Formally Registered?
+b7,How Many Years Of Experience Working In This Sector Does The Top Manager Have?
+b7a,Is The Top Manager Female?
+b8,Does Establishment Have An Internationally-Recognized Quality Certification?
+b8x,Specify The Internationally-Recognized Quality Certifications
+c1,use its own transport to make shipments to its customers in fiscal year 07?
+c2,% annual shipments by own transport fiscal year 07?
+c3,Application To Obtain An electrical connection Submitted Over The Last 2 Years
+c3_BR,Follow-up: Application To Obtain An Electrical Connection Submitted Over The Las
+c4,How Many Days Did It Take For You To Receive An Electrical Connection Service?
+c5,Informal Gift/Payment Expected Or Requested For An Electrical Connection?
+c31,Cost to obtain electrical connection
+c31_BR,Cost to obtain electrical connection
+c32,Electricity consumption in a typical month (kWh)
+c32_BR,Electricity consumption in a typical month (kWh)
+c32b,Cost of monthly electricity consumption
+c6,"Over last FY, Did This Establishment Experience Power Outages?"
+c7,Number Of Power Outages Experienced In A Typical Month In Last Fiscal Year
+c8,How Long Did The Average Power Outage Last?
+c8a,Average Duration of Power Outages: Hours
+c8b,Average Duration of Power Outages: Minutes
+c9a,"In last FY, losses as % of annual sales due to power outages"
+c9b,"In last FY, value of losses due to power outages"
+c10,Generator Shared Or Owned Over The Course Of Last Fiscal Year?
+c11,% Electricity From Generator Owned/Shared By The Establishment In Last Fiscal Yr
+c43,"Over FY, did establishment use on-site solar panels?"
+c44,Percentage of electricity from solar panels
+c12,Application To Obtain A Water Connection Submitted Over The Last 2 Years
+c12_BR,Follow-up: Application To Obtain A Water Connection Submitted Over The Last 2 Ye
+c13,How Many Days Did It Take For You To Obtain A Water Connection?
+c14,"When You Applied For A Water Connection, Was An Informal Gift/payment Requested?"
+c33,Cost to obtain water connection
+c33_BR,Cost to obtain water connection
+c34,Water consumption in a typical month
+c34_BR,Water consumption in a typical month
+c34b,Unit measure of answer to c34
+c34b_BR,Unit measure of answer to c34
+c34bx,Other (Specify)
+c34bx_BR,Other (Specify)
+c34c,Cost of monthly water consumption
+c45,Which best characterizes quality of piped water received from utility provider
+c15,Did You Experience Insufficient Water Supply For Production In Last Fiscal Yr?
+c15_BR,Did You Experience Insufficient Water Supply For Production In Last FY?
+c15_ESBR,Did this establishment experience insufficient water supply?  COMBINED VERSION M
+c152,Did You Experience Insufficient Water Supply In Last FY?
+c152_BR,Did You Experience Insufficient Water Supply In Last FY?
+c16,Frequency Of Incidents Of Water Shortages In A Typical Month In Last Fiscal Yr
+c16_ESBR,Number of incidents of water insufficiency in a typical month.  COMBINED VERSION
+c162,Frequency of Incidents of Water Shortages In A Typical Month In Last FY
+c162_BR,Frequency of Incidents of Water Shortages In A Typical Month In Last FY
+c17,Average Length Of Water Shortages (Affecting Production) In Last Fiscal Year
+c17_ESBR,Average duration of insufficient water supply  COMBINED VERSION Manufacturing fr
+c172,Average Length of Water Shortages In Last Fiscal Year
+c172_BR,Average Length of Water Shortages In Last Fiscal Year
+c35a,"In Last FY, Losses As % of Annual Sales Due To Water Shortages"
+c35a_BR,"In Last FY, Losses As % of Annual Sales Due To Water Shortages"
+c35b,"In Last FY, Value of Losses Due To Water Shortages"
+c35b_BR,"In Last FY, Value of Losses Due To Water Shortages"
+c18,% Of Water Supply (Used In Production) From Public Sources In Last Fiscal Year
+c19,Application To Obtain A Telephone Connection Submitted Over The Last Two Years
+c20,
+c21,
+c22a,Do You Currently Communicate With Clients And Suppliers By E-Mail?
+c22b,Establishment has its own website
+c36,Application To Obtain Fixed Broadband Internet Connection Over The Last 2 Years
+c36_BR,Application To Obtain Fixed Broadband Internet Connection Over The Last 2 Years
+c37,How Many Days Did It Take For You To Obtain Internet Connection?
+c37_BR,How Many Days Did It Take For You To Obtain Internet Connection?
+c38,Cost to obtain Internet connection
+c38_BR,Cost to obtain Internet connection
+c39,Did You Experience Internet Disruptions In Last FY?
+c39_BR,Did You Experience Internet Disruptions In Last FY?
+c40a,Average Length of Internet Disruptions: Hours
+c40a_BR,Average Length of Internet Disruptions: Hours
+c40b,Average Length of Internet Disruptions: Minutes
+c40b_BR,Average Length of Internet Disruptions: Minutes
+c41a,"In Last FY, Losses As % of Annual Sales Due To Internet Disruptions"
+c41a_BR,"In Last FY, Losses As % of Annual Sales Due To Internet Disruptions"
+c41b,"In Last FY, Value of Losses Due To Internet Disruptions"
+c41b_BR,"In Last FY, Value of Losses Due To Internet Disruptions"
+c42,How difficult to switch internet providers?
+c42_BR,How difficult to switch internet providers?
+c23, High-speed Internet connection on establishment's premises?
+c24a,
+c24b,Is The Internet Connection Used To: Order Purchases For This Establishment?
+c24c,Is The Internet Connection Used To: Deliver Services To Your Clients?
+c24d,Is Internet Used To: Do Research And Develop Ideas On New Products And Services?
+c25,was unavailability of internet connection experienced in last fiscal year?
+c26,frequency of unavailability of internet connection in av. month in last fisc yr
+c27,length of unavailability of internet connection in av. month in last fiscal yr
+c29,Financing Source For The Cell Phones Used For Operation Of The Establishment
+c30a,How Much Of An Obstacle: Electricity To Operations Of This Establishment?
+c30b,How Much Of An Obstacle: Telecommunications To Operations Of This Establishment?
+d1a1a,Establishment'S Main Product/Service Last FY
+d1a1a_BR,Follow-up: Establishment'S Main Product/Service Last FY
+d1a2,First Product/Service Isic Code
+d1a2_v4,Main Product/Service ISIC (Rev. 4) Code
+d1a3,"First Product/Service, Percent Of Total Annual Sales"
+d2,"In Last Fiscal Year, What Were This Establishment’S Total Annual Sales?"
+d2_BR,"Follow-up: In Last Fiscal Year, What Were This Establishment'S"
+d2x, d2x - amount in letters
+d2a1,What were the establishment's sales 2 years ago?
+d2a1_BR,Follow-up: What were the establishment's sales 2 years ago?
+d2a1x,Please Also Write Out The Number
+d1a6a,Total number of hotel rooms in the last FY
+d1a6b,Total areas of rooms in the last FY
+d1a6c,Specify units
+d3a,% of sales: National sales
+d3a_BR,Follow-up: % of Sales: National Sales
+d3b,% o sales: Indirect exports
+d3b_BR,Follow-up: % O Sales: Indirect Exports
+d3c,% of sales: Direct exports
+d3c_BR,Follow-up: % of Sales: Direct Exports
+d31x,Main destination of exports (country code)
+d31x_BR,Main destination of exports (country code)
+d32,Main point of exit
+d32_BR,Main point of exit
+d42,"When goods exported directly, was any inspection, certification, or licensing do"
+d43a,"Average duration to conduct inspections, certifications, and licensing: days"
+d43b,"Average duration to conduct inspections, certifications, and licensing: hours"
+d4,"In last FY, avg. num. of days for exported goods to clear customs?"
+d4a,"In Last FY, Avg. Num. of Days For Exported Goods To Clear Customs?"
+d4a_BR,"In Last FY, Avg. Num. of Days For Exported Goods To Clear Customs?"
+d4b,"If less than a day, total hours for exported goods to clear customs"
+d4b_BR,"If less than a day, total hours for exported goods to clear customs"
+d33a,"In Last FY, Avg. Num. of Days For Exported Goods To Clear all border control age"
+d33a_BR,"In Last FY, Avg. Num. of Days For Exported Goods To Clear all border control age"
+d33b,"If less than a day, total hours for exported goods to clear all border control a"
+d33b_BR,"If less than a day, total hours for exported goods to clear all border control a"
+d34,Costs to Comply with all Export Requirements (% of value of goods exported)
+d34_BR,FCA costs to comply with all export requirements (% of value of goods exported)
+d342,Costs to Comply with all Export Requirements (% of value of goods exported)
+d342b,Most Frequently Used Incoterm When Exporting Directly
+d35,Any exports shipped by mail parcel?
+d35_BR,Any exports shipped by main parcel?
+d352,Any online orders that didn't require custom duties in destination
+d36a,"In Last FY, Avg. Num. of Days For Exported Goods To Clear all border control age"
+d36a_BR,"In Last FY, Avg. Num. of Days For Exported Goods To Clear all border control age"
+d36b,"If less than a day, total hours for exported goods to clear all border control a"
+d36b_BR,"If less than a day, total hours for exported goods to clear all border control a"
+d37,Average cost of digital exports (% of value of goods)
+d37_BR,Average cost of digital exports (% of value of goods)
+d5,
+d5a,"In Clearing Exports Through Customs,Informal Gift/Payment Expected or Requested?"
+d6,"In last FY, Export Losses Due To Theft As % Of value of products"
+d7,"In last FY, Export Losses Due To Breakage Or Spoilage As % Of value of products"
+d8,In What Year Did This Establishment First Export Directly Or Indirectly?
+d9,
+d10,"In last FY, % of value of products lost in transit due to theft"
+d10a,% consignment value dom. exports lost in transit due to theft/breakage/spoilage
+d11,"In last FY, % of value of products lost in transit due to breakage or spoilage?"
+d12a,% Of Material Inputs And Supplies Of Domestic Origin In Last Fiscal Year
+d12a_BR,Follow-up: % of Material Inputs And Supplies of Domestic origin In Last Fiscal Y
+d12b,% Of Material Inputs And Supplies Of Foreign Origin In Last Fiscal Year
+d12b_BR,Follow-up: % of Material Inputs And Supplies of Foreign origin In Last Fiscal Ye
+d13,Were Any Of These Material Inputs And Supplies Imported Directly?
+d13_BR,Follow-up: Were Any of These Material Inputs And Supplies Imported Directly?
+d38x,Main origin of imports (country code)
+d38x_BR,Main origin of imports (country code)
+d39,Main point of entry
+d39_BR,Main point of entry
+d44,"Inspection, certification or licensing prior to point of entry"
+d45a,Average duration to clear customs: Days
+d45b,Average duration to clear customs: Hours
+d14,Avg. num. of Days For Imported Goods To Clear Customs In Last Fiscal Year
+d14a,Avg. Num. of Days For Imported Goods To Clear Customs In Last Fiscal Year
+d14a_BR,Avg. Num. of Days For Imported Goods To Clear Customs In Last Fiscal Year
+d14b,"If less than a day, total hours for imported goods to clear customs"
+d14b_BR,"If less than a day, total hours for imported goods to clear customs"
+d40a,"In Last FY, Avg. Num. of Days For Imported Goods To Clear all border control age"
+d40a_BR,"In Last FY, Avg. Num. of Days For Imported Goods To Clear all border control age"
+d40b,"If less than a day, total hours for imported goods to clear all border control a"
+d40b_BR,"If less than a day, total hours for imported goods to clear all border control a"
+d41,Costs to Comply with all Import Requirements (% of value of goods imported)
+d41_BR,DAP costs to comply with all import requirements (% of value of goods imported)
+d412,Costs to Comply with all Import Requirements (% of value of goods imported)
+d412b,Most Frequently Used Incoterm When Importing Directly
+d15,
+d15a,"In Clearing Imports Through Customs,Informal Gift/Payment Expected or Requested?"
+d16,Avg. days of inventory of most important input kept by establishment
+d17,Avg. days of inventory of main sales item kept by establishment
+d30a,How Much Of An Obstacle: Transport?
+d30b,How Much Of An Obstacle: Customs And Trade Regulations?
+o1,"In the last three years, establishment had any commercial dispute?"
+o1_BR,"In the last three years, establishment had any commercial dispute?"
+o2,"Use of courts, arbitration etc. to (or attempt to ) resolve  commercial dispute?"
+o2_BR,"Use of courts, arbitration etc. to (or attempt to ) resolve  commercial dispute?"
+o3a,Reliable mechanism to  resolve commercial disputes: Arbitration?
+o3a_BR,Reliable alternative to courts for resolving commercial disputes: Arbitration?
+o3a2,Reliable mechanism to  resolve commercial disputes: Arbitration?
+o3b,Reliable mechanism to resolve commercial disputes:Mediation?
+o3b_BR,Reliable alternative to courts for resolving commercial disputes:Mediation etc.?
+o3b2,Reliable mechanism to resolve commercial disputes:Mediation?
+e1,"In last FY, main market for establishment's main product"
+e1_BR,"Follow-up: In Last FY, Main Market For Establishment'S Main Product"
+e1_ESBR,"In Last FY, Main Market For Establishment'S Main Product. COMBINED VERSION Manuf"
+e2,How Many Competitors Did This Establishment’S Main Product/Product Line Face?
+e2b,"In main market, number of  competitors faced by establishment's main product"
+e2b_BR,Follow-up: Competitors For The Main Product/Service In The Main Market
+e2b_ESBR,Competitors For The Main Product/Service In The Main Market. COMBINED VERSION Ma
+e31a,Market share of largest competitor in the last fiscal year
+e31a_BR,Market share of largest competitor in the last fiscal year
+e31b,Market share of largest competitor in the last fiscal year
+e31b_BR,Market share of largest competitor in the last fiscal year
+e312,Which Best Descibes Establishment's Main Market
+e3,no. sales of main product increase/remain the same/decrease in last fiscal yr?
+e4,did price of main product increase/remain the same/decrease in last fiscal yr?
+e6,Do You Use Technology Licensed From A Foreign-Owned Company?
+e6_BR,Follow-up: Do You Use Technology Licensed From A Foreign-Owned Company?
+e6_ESBR,Do You Use Technology Licensed From A Foreign-Owned Company?  COMBINED VERSION M
+e11,Does This Establishment Compete Against Unregistered Or Informal Firms?
+e32,Change in competition in the last year?
+e32_BR,Change in competition in the last year?
+e33,Establishment can increase prices more than competitors without losing customers
+e33_BR,Establishment can increase prices more than competitors without losing customers
+e34,SOEs operating in the establishment's main market?
+e34_BR,SOEs operating in the establishment's main market?
+e35,How SOE affects ability to grow and expand?
+e35_BR,How SOE affects ability to grow and expand?
+e30,How Much Of An Obstacle: Practices of competitors in informal sector?
+f1,"In last FY, What Was The Capacity Utilization (%) Of This Establishment?"
+f2,Number Of Hours Per Week Operated By The Establishment In Last Fiscal Year
+g1a,Percentage Of The Land Occupied: Owned By This Establishment
+g1b,Percentage Of The Land Occupied: Rented Or Leased By This Establishment
+g1c,Percentage Of The Land Occupied: Other
+g2,Applic. To Obtain A Construction-Related Permit Submitted Over The Last 2 Years
+g3,How Many Days Did It Take For You To Obtain A Construction-Related Permit?
+g4,Informal Gift/Payment Expected Or Requested For A Construction-Related Permit
+g31,"In last 2 years, establishment applied for occupancy permit"
+g31_BR,"In last 2 years, establishment applied for occupancy permit"
+g32,Wait for occupancy permit
+g32_BR,Wait for occupancy permit
+g33,Cost of occupancy permit
+g33_BR,Cost of occupancy permit
+g34,"Land disputes and the sale of property: Deeds, Title certificates etc recognized"
+g5a,What Is The Total Selling Area In This Establishment?
+g5b,The Area Is Measured In:
+g5bx,Specify Other Units (If Not Included Above) The Area Is Measured In
+g6a,Percentage Of The Building Occupied: Owned By This Establishment
+g6b,Percentage Of The Building Occupied: Leased or Rented By This Establishment
+g6c,Percentage Of The Building Occupied: Other
+g7,Acquired Additional Land Or Buildings To Expand Operations In The Last 3 Years?
+g8,
+g8a,"In The Last 3 Years, Has This Est. Been Succes. In Acquiring Land ?"
+g30a,How Much Of An Obstacle: Access To Land?
+g30b,how much of an obstacle are zoning restrictions to the operations of this firm?
+h1,"H1. During the last three years, has this establishment introduced new or signif"
+h2,H2. Were any of the new or significantly improved products or services also new
+h3x,Describe In Detail The Main New or Significantly Improved Product or Service
+h4x,Describe How The Main New/Significantly Improved Product or Service Is Different
+h32x,Describe In Detail The Main New or Significantly Improved Product or Service
+h5,
+h6x,Describe Main New/Significantly Improved Process This Establishment Introduced
+h7x,How The Main New/Significantly Improved Process Is Different
+h62x,Describe Main New/Significantly Improved Process This Establishment Introduced
+h8,"H7. During the last three years, did this establishment spend on formal research"
+h30,How Much Of An Obstacle: Courts
+i1,"In last FY, Did This Establishment Pay For Security?"
+i2a,Percentage Of Total Annual Sales Paid For Security In Last Fiscal Year
+i2b,"In Last Fiscal Year, What Is The Total Annual Cost Of Security?"
+i3,"Losses Due To Theft, Robbery, Vandalism Or Arson Experienced In Last Fiscal Year"
+i4a,"Losses Due To Theft, Robbery, Vandalism Or Arson In Last Fiscal Yr (% Of Sales)"
+i4b,"Value Of Losses Due To Theft, Robbery, Vandalism Or Arson In Last Fiscal Yr"
+i30,"How Much Of An Obstacle: Crime, Theft And Disorder?"
+ge3,Experience damage of physical assets due to extreme weather events?
+ge3_BR,Experience damage of physical assets due to extreme weather events?
+ge3a,Monetary damage of physical assets?
+ge3a_BR,Monetary damage of physical assets?
+ge7,"Over the last 3 years, establishment monitor its CO2 emissions?"
+ge7_BR,"Over the last 3 years, establishment monitor its CO2 emissions?"
+ge8,"Over last 3 years, establishment adopt energy management measures?"
+ge8d,"Over last 3 years, establishment adopt energy management measures?"
+ge8d_BR,"Over last 3 years, establishment adopt energy management measures?"
+h7a,"The Court System Is Fair, Impartial And Uncorrupted"
+h7b,
+h7c,
+h7d,
+j1,"q44_6. in general, in resolving business disputes, do you believe your country's"
+j1a,Government officials interpretations of the laws are consistent and predictable
+j2,What % Of Senior Management Time Was Spent In Dealing With Govt Regulations?
+j3,"Over The Last 12 Months, Was This Establishment Inspected By Tax Officials?"
+j3_BR,"Follow-up: Over The Last 12 Months, Was This Establishment Inspected By Tax offi"
+j4,Frequency Of Inspections/Requirement For Meeting By Tax Officials
+j5,In Any Of These Inspections Was A Gift/Informal payment Requested ?
+j32,Did any of these visits or meetings consist of a tax audit?
+j32_BR,Did any of these visits or meetings consist of a tax audit?
+j33,Weeks until final audit report was received
+j33_BR,Weeks until final audit report was received
+j34,Establishment outsourced some tax-related activities in the last FY
+j34_BR,Establishment outsourced some tax-related activities in the last FY
+j35a,Total annual time spent on tax compliance (hours)
+j35a_BR,Total annual time spent on tax compliance (hours)
+j35b,Average monthly time spent on tax compliance (hours)
+j35b_BR,Average monthly time spent on tax compliance (hours)
+j35,"Total Hours to Prepare, File and Pay Taxes"
+j36,"In last FY, did establishment file taxes electronically"
+j36_BR,"In last FY, did establishment file taxes electronically"
+j37,"In last FY, did establishment pay taxes electronically"
+j37_BR,"In last FY, did establishment pay taxes electronically"
+j38,"In the last 3 yrs., establishment has applied for a VAT refund"
+j38_BR,"In the last 3 yrs., establishment has applied for a VAT refund"
+j39,Weeks to receive VAT refund
+j39_BR,Weeks to receive VAT refund
+j40,Main reason for not applying for a VAT tax refund
+j40_BR,Main reason for not applying for a VAT tax refund
+j6,% Of Contract Value Avg. Firm Pays In Informal Gifts To Govt To Secure Contract?
+j6a,Government Contract Secured (Or Attempted) In The Last 12 Months?
+j6a_BR,Follow-up: Government Contract Secured (or Attempted) In The Last 12 Months?
+j41,Degree of difficulty to comply with govt contract tender requirements
+j41_BR,Degree of difficulty to comply with govt contract tender requirements
+j42,Establishment has held a govt contract in last 3 yrs?
+j42_BR,Establishment has held a govt contract in last 3 yrs?
+j43,Typical number of days to receive payment under govt contract
+j43_BR,Typical number of days to receive payment under govt contract
+j7a,Percent Of Total Annual Sales Paid In Informal Payments
+j7b,Total Annual Informal Payment
+j8,
+j10,Application To Obtain An Import License Submitted Over The Last 2 Years?
+j11,How Many Days Did It Take To Obtain Your Import License?
+j12,"When You Applied For An Import License, Was An Informal Gift/payment Requested?"
+j13,Application To Obtain An Operating License Submitted Over Last 2 Years?
+j14,How Many Days Did It Take To Obtain Your Operating License?
+j15,When You Applied For Operating License Was An Informal Gift/payment Requested?
+j30a,How Much Of An Obstacle: Tax Rates
+j30b,How Much Of An Obstacle: Tax Administrations
+j30c,How Much Of An Obstacle: Business Licensing And Permits
+j30d,
+j30e,How Much Of An Obstacle: Political Instability
+j30f,How Much Of An Obstacle: Corruption
+j30g,extent of obstacle - regulation on hours of operation
+j30h,extent of obstale - regulations on pricing & mark-ups
+k1a,% Of Material Inputs Or Services Purchases Paid For Before Delivery
+k1b,% Of Material Inputs Or Services Purchases Paid For On Delivery
+k1c,"In last FY, % Of Material Inputs Or Services Paid For After Delivery"
+k1d,"in last fiscal yr, did you pay for any material inputs/services after delivery?"
+k1e,% material inputs/services paid for after delivery in last fiscal year
+k2a,% Of Total Annual Sales Paid For Before The Delivery In Last Fiscal Year
+k2b,And What Percent Were: Paid On Delivery?
+k2c,"In last FY, % Of Total Annual Sales Paid For After Delivery"
+k3a,% Of Working Capital Financed From Internal Funds/Retained Earnings
+k3b,% of Working capital Borrowed from banks private
+k3bc,% Of Working Capital Borrowed From Banks
+k3c,% of Working capital Borrowed from banks state owned
+k3d,
+k3e,% Of Working Capital Borrowed From Non-Bank Financial Institutions
+k3f,% Of Working Capital Purchased On Credit/Advances From Suppliers /Customers
+k3g,Issued bonds
+k3h,"       Other, moneylenders, etc."
+k3hd,"% Of Working Capital Financed By Other (Money Lenders, Friends, Relatives, Etc)"
+k3hdx,k3hdx. SPECIFY SOURCE
+k3i,"       Other, moneylenders, relatives, etc."
+k3j,Other
+k3dgh,"% of Working Capital Financed By Friends, Relatives, Informal Money Lenders, Oth"
+k4,Did This Establishment Purchase Any Fixed Assets In Last Fiscal Yr?
+k4b,Purchase Any New/Used Fixed Assets?
+k5a,"Last FY, % Fixed Assets Funded By: Internal Funds/Retained Earnings"
+k5b,fixed assets : borrowed from private banks
+k5bc,"Last FY, % Fixed Assets Funded By: Bank Borrowing"
+k5c,fixed assets: borrowed from state-owned banks
+k5d,"       Friends, Family, relatives"
+k5e,"Last FY, % Fixed Assets Funded By: Non-Bank Financial Institutions"
+k5f,"Last FY, % Fixed Assets Funded By: Credit From Suppliers/Advances From Customers"
+k5g,"       Other, moneylenders, bonds, etc"
+k5h,"       Other, moneylenders, bonds, etc"
+k5hd,% fixed assets financed from other sources FY 07
+k5hdJx,k5hdJx. SPECIFY SOURCE
+k5hdej,"fixed assets:other (moneylenders, friends, relatives,"
+k5hdj,"Last FY, % Fixed Assets Funded By:  Other (Money Lenders\Friends\Relatives\Etc)"
+k5i,"Last FY, % Fixed Assets Funded By: Owners’ Contributions Or Issued New Equity"
+k5j,
+k5k,"       Other, moneylenders, bonds, etc"
+k5dgh,"Last FY, % Fixed Assets Funded By: Friends\Relatives\Informal Money Lenders\Othe"
+k6,Does This Establishment Have A Checking And\Or Saving Account?
+k7,"At This Time, Does This Establishment Have An Overdraft Facility?"
+k8,Establishment has A Line Of Credit Or Loan From A Financial Institution?
+k8_BR,Follow-up: Establishment Has A Line of Credit or Loan From A Financial Instituti
+k82,Establishment Has A Line of Credit or Loan From A Financial Institution?
+k82_BR,Establishment Has A Line of Credit or Loan From A Financial Institution?
+k82b,Establishment Has A Line of Creidt from a Financial Institution?
+k82a,Establishment Has A Loan From A Financial Institution?
+k9,Type Of Financial Institution That Granted The Line Of Credit Or Loan
+k10,Year When The Most Recent Loan/Line Of Credit Approved
+k11,"For The Most Recent Loan, What Was The Value At The Time Of Approval?"
+k12,Was est. granted to pay off the loan/lline of credit from time received?
+k13,Financing Required For The Most Recent Line Of Credit Or Loan
+k14a,"Type Of Collateral Required For The Most Recent Loan? Land, Buildings"
+k14b,Type Of Collateral Required For The Most Recent Loan? Equipment
+k14c,Type Of Collateral Required For The Most Recent Loan? Accounts
+k14d,Type Of Collateral Required For The Most Recent Loan? Personal Assets
+k14e,Type Of Collateral Required For The Most Recent Loan? Other
+k15,
+k15a,Value Of Collateral Required For The Most Recent Credit/Loan
+k15b,K15B. What is the total number of outstanding loans or open lines of credit held
+k15c,K15C. What is the total value of outstanding loans or lines of credit held by th
+k15d,"K15D. At this time, does the owner or owners of this establishment have any outs"
+k16,"In Last Fiscal Yr, Did Establishment Apply For New Loans/Lines Of Credit?"
+k16_BR,"Follow-up: In Last FY, Did Establishment Apply For New Loans/Lines of Credit?"
+k162,"In Last FY, Did Establishment Apply For New Loans/Lines of Credit?"
+k162_BR,"In Last FY, Did Establishment Apply For New Loans/Lines of Credit?"
+k162a,"In Last FY, Did Establishment Apply For Loans from Financial Institution?"
+k162b,"In Last FY, Did Establishment Apply For Line of Credit from Financial Institutio"
+k17,Main Reason For Not Applying For New Loans Or New Lines Of Credit
+k18,K18. Loan applications submitted
+k18a,apply for any new loans/lines of credit that were rejected in last fiscal year?
+k19,How many of those loan or line of credit applications were rejected?
+k20,       Referring only to this most recent application for a line of credit or lo
+k20a,K20. Referring only to this most recent application for a line of credit or loan
+k20a1,K20A1
+k20a1_BR,Follow-up: What Was The Outcome of That Most Recent Application For Loan/Line of
+k21,Financial Statements Checked & Certified By External Auditor In Last Fiscal Yr?
+k33,Percentage of payments received using e-payments
+k33_BR,Percentage of payments received using e-payments
+k34,Main type of e-payment accepted
+k34_BR,Main type of e-payment accepted
+k342,Main type of e-payment accepted
+k342x,Other (Specify)
+k35,Avg. days to receive main type of e-payment
+k35_BR,Avg. days to receive main type of e-payment
+k36,Cost per transaction (% of transaction) to receive main type of e-payment
+k36_BR,Cost per transaction (% of transaction) to receive main type of e-payment
+k37,Monthly fees and subscription costs to receive main type of e-payment
+k37_BR,Monthly fees and subscription costs to receive main type of e-payment
+k38,Percentage of payments made using e-payments
+k38_BR,Percentage of payments made using e-payments
+k39,Main type of e-payment used to make payments
+k39_BR,Main type of e-payment used to make payments
+k392,Main type of e-payment used to make payments
+k392x,Other (Specify)
+k40,Cost per transaction (% of transaction) to make main type of e-payment
+k40_BR,Cost per transaction (% of transaction) to make main type of e-payment
+k30,How Much Of An Obstacle: Access To Finance
+j31,"In resolving commercial disputes, courts are independent and impartial"
+j31_BR,"In resolving commercial disputes, courts are independent and impartial"
+r1,What Happened When Problem In The Production Process/Services Provision Arose?
+r2,Did This Establishment Monitor Any Production/Service Performance Indicators?
+r3,How Many Production/Service Provision Performance Indicators Were Monitored?
+r4,Did This Establishment Have Production/Service Provision Targets?
+r5,What Best Describes The Time Frame of Production/Service Provision Targets?
+r6,How Easy To Achieve Its Production/Service Provision Targets?
+r7,Who Was Aware of The Production/Service Provision Targets At This Establishment?
+r8,Was There Performance Bonuses Based On Production/Service Provision Targets?
+r9,What Were Managers' Performance Bonuses Usually Based On?
+r10,What Was The Primary Way Non-Managers Were Promoted?
+r11,When Was An Under-Performing Non-Manager Reassigned or Dismissed?
+k31,Total cost to apply for most recent loan
+k31_BR,Total cost to apply for most recent loan
+k32,Days to receive a decision about most recent loan application
+k32_BR,Days to receive a decision about most recent loan application
+l1,"Num. Permanent, Full-Time Employees At End Of Last Fiscal Year"
+l1_BR,"Follow-up: Num. Permanent, Full-Time Employees At End of Last Fiscal Year"
+l1a,Num. Part-time Employees At End of Last Fiscal Year
+l1a_BR,"Num. Permanent, Full-Time Man Employees At End of Last Fiscal Year"
+l2,"Num. Permanent, Full-Time Employees At End Of 3 Fiscal Years Ago"
+l3a,Num. Full-time Employees At End Of Last Fiscal Yr: production workers
+l3b,Num. Full-time Employees At End Of Last Fiscal Yr: non-production workers
+l4a,Num. Full-time Employees At End Of Last Fiscal Yr: Skilled Production Workers
+l4a1,"Num. of Permanent, Full-Time Highly Skilled Production Workers, Last FY"
+l4a2,"Num. of Permanent, Full-Time Semi Skilled Production Workers, Last FY"
+l4b,Num. Full-time Employees At End Of Last Fiscal Yr: Unskilled Production Workers
+l5,Num. Full-time Employees At End Of Last Fiscal Yr: female
+l5a,Num. Full-time Employees At End Of Last Fiscal Yr: female production workers
+l5b,Num. Full-time Employees At End Of Last Fiscal Yr: female non-production workers
+l6,Num. Full-Time Temporary Employees At End Of Last Fiscal Yr
+l6a,L6A. How many full-time temporary employees employed throughout 1391 were female
+l7,
+l8,Avg. Length Of Employment Of All Full-time Temporary Employees In Last Fiscal Yr
+l37,"In the last 3 yrs., establishment has been involved in any labor dispute"
+l37_BR,"In the last 3 yrs., establishment has been involved in any labor dispute"
+l38,
+l38_BR,Typical number of weeks to resolve labor dispute
+l38a,Time to Resolve a labor Dispute:Months
+l38b,Time to Resolve a labor Dispute:Days
+l39,Cost to resolve labor dispute
+l39_BR,Cost to resolve labor dispute
+l40,"In last FY, was establishment visited by health and safety inspectors"
+l40_BR,"In last FY, was establishment visited by health and safety inspectors"
+l41,Was a report issued for health and safety inspection
+l41_BR,Was a report issued for health and safety inspection
+l9,Average educational attainment of a typical production worker
+l9a,Average Years Of Education For Typical Production Worker
+l9a2,L9A2. What is the average number of years of education of a typical female perma
+l9b,% Of Full Time Workers Completed High School
+l9b1,Number of Full Time Workers Completed High School
+l10,"Formal Training Programs For Permanent, Full-time Employees In Last Fiscal Yr"
+l11a,% Permanent Full-time Production Employees Received Formal Training In Last FFY
+l11a1,Training Programs Amount: Production Full-Time Permanent Employees Trained
+l11b,% Permanent Fulltime NonProduction Employees Received Formal Training In Last FY
+l11b1,Training Programs Amount:Non-Production Full-Time Permanent Employees Trained
+l12,
+l12a,% Permanent Full-Time Female Employees Received Formal Training In Last FY
+l12a1,Training Programs Amount: Full-Time Permanent Female Employees Trained
+l31,"In the last FY, number of workers establishment needed to hire"
+l31_BR,"In the last FY, number of workers establishment needed to hire"
+l32,"In the last FY, number of workers establishment hired"
+l32_BR,"In the last FY, number of workers establishment hired"
+l33,Main reason establishment did not hire more workers in the last FY
+l33_BR,Main reason establishment did not hire more workers in the last FY
+l34,"In the last 3 yrs., establishment has dismissed any permanent, full-time workers"
+l34_BR,"In the last 3 yrs., establishment has dismissed any permanent, full-time workers"
+l35,Typical number of weeks to dismiss full-time permanent worker
+l35_BR,Typical number of weeks to dismiss full-time permanent worker
+l36,Typical number of weeks paid in severance
+l36_BR,Typical number of weeks paid in severance
+l13,
+l14a,
+l14b,
+l30a,How Much Of An Obstacle: Labor Regulations?
+l30b,How Much Of An Obstacle: Inadequately Educated Workforce?
+l30d,How Much of An Obstacle: The regulation of dismissing workers?
+l30c,How Much of An Obstacle: The cost of hiring new workers?
+m1d,Rotation Order
+m1a,Biggest Obstacle Affecting The Operation Of This Establishment
+n1a,fy07 % of your total annual sales came from: manufacturing
+n1b,fy07 % of your total annual sales came from: services
+n1c,fy07 % of your total annual sales came from: others
+n2a,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal Year"
+n2a_BR,"Follow-up: Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal"
+n2a2,Social security payments and employment-based taxes
+n2a2_BR,Social security payments and employment-based taxes
+n2a1,Total Annual Cost of labor In Last FY
+n2b,Total Annual Costs Of Electricity In Last Fiscal Year
+n2k,Total Annual Cost of Water
+n2k_BR,Total Annual Cost of Water
+n2l,"Total Annual Cost of high-speed, fixed broadband internet"
+n2l_BR,"Total Annual Cost of high-speed, fixed broadband internet"
+n2c,total annual costs of communications services in last fiscal year
+n2d,"fy07 total annual cost of rental of land/buildings, equipment, furniture"
+n2e,Cost Of Raw Materials And Intermediate Goods Used In Prod. In Last Fiscal Year
+n2f,Total Annual Costs Of Fuel In Last Fiscal Year
+n2g,Total annual costs of transport for goods (not including fuel)
+n2h,total annual costs of water in last fiscal year
+n2i,Total Annual Cost Of Finished Goods/Materials Bought To Resell In Last Fiscal Yr
+n2j,Other Cost Of Production
+n2p,Total Cost of Sales In Last FY
+n2ra,"N2E. From this establishment's Income Statement for fiscal year 1391, please pro"
+n2rb,"N2F. From this establishment's Income Statement for fiscal year 1391, please pro"
+n3,What Were the Establishment Sales 3 years ago (FY 2009)
+n4a,average monthly compensation of a production full-time worker in last fiscal yr
+n4b,
+n5a,Total Annual Expenditure For Purchases Of Equipment In Last Fiscal Yr
+n5b,Total Annual Expenditure For Purchases Of Land And Buildings In Last Fiscal Yr
+n5c,Total Annual Expenditure For Purchases of Equipment In Year Prior To Last FY
+n5d,Total Annual Expenditure On Land And Buildings In Year Prior To Last FY
+n6a,"Net Book Value Of Machinery Vehicles, And Equipment In Last Fiscal Year"
+n6b,Net Book Value Of Land And Buildings In Last Fiscal Year
+n7a,Cost For Establishment To Re-Purchase All Of Its Machinery
+n7b,Cost For Establishment To Re-Purchase All Of Its Land And Buildings
+n11,Effective income-based tax rate
+n11_BR,Effective income-based tax rate
+n12,Effective consumption tax rate
+n12_BR,Effective consumption tax rate
+a20d,Close Day of The Last Completed Fiscal Year
+a20d_BR,Follow-up: Close Day of The Last Completed Fiscal Year
+a20m,Close Month of The Last Completed Fiscal Year
+a20m_BR,Follow-up: Close Month of The Last Completed Fiscal Year
+a20y,Close Year of The Last Completed Fiscal Year
+a20y_BR,Follow-up: Close Year of The Last Completed Fiscal Year
+a20_BR,YEAR
+q_version,Version of the Questionnaire
+a1d,Mode of Collection
+strata,group(a2 a4anew a6a panel)
+strata_BR,Strata for follow-up survey sample. Will differ from strata due to collapsing
+strata_all,"CONTROL: strata indicator variable, all economies"

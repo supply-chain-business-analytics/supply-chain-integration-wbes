@@ -1,0 +1,5 @@
+index,items,cronbach_alpha
+SCI_supplier,"fi_share, k3f_share, e6",0.197
+SCI_internal,"b8, l10, h1, h5, h8",0.648
+SCI_customer,"ex_share, exporter",0.799
+SCI_digital,"c22b, c22a",0.675

@@ -1,0 +1,28 @@
+sales_growth | size      = 1.0                       | N= 79,901 | supplier=+0.012   internal=+0.047*  customer=+0.024*  digital=+0.004*
+sales_growth | size      = 2.0                       | N= 62,734 | supplier=+0.014   internal=+0.059*  customer=+0.004   digital=+0.001 
+sales_growth | size      = 3.0                       | N= 39,274 | supplier=-0.013   internal=+0.018   customer=+0.016*  digital=-0.017 
+sales_growth | sector_MS = Manufacturing             | N= 98,576 | supplier=+0.010   internal=+0.040*  customer=+0.016*  digital=+0.002 
+/Volumes/Suphie-4T/Yasin_Project/code/08_heterogeneity.py:14: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  m = smf.wls(f"{y} ~ {rhs}", data=d, weights=d["wt"]).fit(
+sales_growth | sector_MS = Services                  | N= 83,333 | supplier=+0.012   internal=+0.056*  customer=+0.019*  digital=+0.002*
+sales_growth | region    = 1                         | N= 23,425 | supplier=-0.030   internal=+0.064   customer=+0.022*  digital=+0.004 
+sales_growth | region    = 2                         | N= 22,057 | supplier=-0.018   internal=+0.059*  customer=+0.030*  digital=+0.005 
+sales_growth | region    = 3                         | N= 58,692 | supplier=-0.003   internal=+0.042*  customer=+0.005   digital=+0.005 
+sales_growth | region    = 4                         | N= 24,715 | supplier=-0.022   internal=+0.052*  customer=+0.007   digital=-0.015 
+sales_growth | region    = 5                         | N= 20,106 | supplier=-0.009   internal=+0.013   customer=+0.023   digital=-0.001 
+sales_growth | region    = 6                         | N= 29,463 | supplier=+0.032*  internal=+0.032*  customer=+0.021   digital=+0.003*
+emp_growth   | size      = 1.0                       | N= 90,141 | supplier=+0.003   internal=+0.021*  customer=+0.013*  digital=-0.005 
+emp_growth   | size      = 2.0                       | N= 69,490 | supplier=-0.009   internal=+0.032*  customer=-0.008   digital=-0.005*
+emp_growth   | size      = 3.0                       | N= 42,723 | supplier=-0.018   internal=+0.008   customer=-0.004   digital=-0.012 
+emp_growth   | sector_MS = Manufacturing             | N=110,324 | supplier=-0.002   internal=+0.023*  customer=+0.002   digital=-0.008*
+/Volumes/Suphie-4T/Yasin_Project/code/08_heterogeneity.py:14: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  m = smf.wls(f"{y} ~ {rhs}", data=d, weights=d["wt"]).fit(
+emp_growth   | sector_MS = Services                  | N= 92,030 | supplier=-0.003   internal=+0.029*  customer=+0.008*  digital=-0.004 
+emp_growth   | region    = 1                         | N= 25,908 | supplier=+0.013   internal=+0.022   customer=+0.006   digital=-0.010 
+emp_growth   | region    = 2                         | N= 24,588 | supplier=-0.012   internal=+0.015*  customer=-0.001   digital=-0.019*
+emp_growth   | region    = 3                         | N= 65,912 | supplier=-0.004   internal=+0.011   customer=+0.004   digital=-0.002 
+emp_growth   | region    = 4                         | N= 29,245 | supplier=-0.012   internal=+0.033*  customer=+0.003   digital=-0.007 
+emp_growth   | region    = 5                         | N= 23,028 | supplier=+0.003   internal=+0.009   customer=+0.003   digital=-0.020*
+emp_growth   | region    = 6                         | N= 30,192 | supplier=-0.004   internal=+0.033*  customer=+0.008   digital=-0.002 
+
+Saved results/table7_heterogeneity.csv  (* = p<0.05)

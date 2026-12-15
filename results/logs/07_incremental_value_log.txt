@@ -1,0 +1,26 @@
+sales_growth  | Controls only          | R2 = 0.0154 (sd 0.0011)
+sales_growth  | Controls + Supplier    | R2 = 0.0174 (sd 0.0012)
+sales_growth  | Controls + Internal    | R2 = 0.0175 (sd 0.0000)
+sales_growth  | Controls + Customer    | R2 = 0.0171 (sd 0.0009)
+sales_growth  | Controls + Digital     | R2 = 0.0157 (sd 0.0006)
+sales_growth  | Full model (all SCI)   | R2 = 0.0204 (sd 0.0008)
+emp_growth    | Controls only          | R2 = 0.0504 (sd 0.0010)
+emp_growth    | Controls + Supplier    | R2 = 0.0519 (sd 0.0017)
+emp_growth    | Controls + Internal    | R2 = 0.0528 (sd 0.0011)
+emp_growth    | Controls + Customer    | R2 = 0.0521 (sd 0.0015)
+emp_growth    | Controls + Digital     | R2 = 0.0526 (sd 0.0014)
+emp_growth    | Full model (all SCI)   | R2 = 0.0566 (sd 0.0017)
+
+      outcome                model  R2_mean  R2_sd  delta_R2_vs_controls  pct_gain
+sales_growth        Controls only   0.0154 0.0011                0.0000    0.0000
+sales_growth  Controls + Supplier   0.0174 0.0012                0.0019   12.6434
+sales_growth  Controls + Internal   0.0175 0.0000                0.0021   13.3103
+sales_growth  Controls + Customer   0.0171 0.0009                0.0017   10.7079
+sales_growth   Controls + Digital   0.0157 0.0006                0.0003    2.0857
+sales_growth Full model (all SCI)   0.0204 0.0008                0.0050   32.5855
+  emp_growth        Controls only   0.0504 0.0010                0.0000    0.0000
+  emp_growth  Controls + Supplier   0.0519 0.0017                0.0015    3.0181
+  emp_growth  Controls + Internal   0.0528 0.0011                0.0024    4.8147
+  emp_growth  Controls + Customer   0.0521 0.0015                0.0017    3.3976
+  emp_growth   Controls + Digital   0.0526 0.0014                0.0022    4.3882
+  emp_growth Full model (all SCI)   0.0566 0.0017                0.0062   12.3142

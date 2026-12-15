@@ -1,0 +1,37 @@
+Firms matched to productivity data: 251532 / 292314
+
+=== ln_sales_per_worker | M1_overall | N=224,174 | R2=0.366 ===
+               coef      se       p
+SCI_overall  0.1979  0.1850  0.2848
+ln_size      0.1993  0.0914  0.0292
+ln_age       0.0347  0.0442  0.4328
+b2b          0.0035  0.0006  0.0000
+
+=== ln_sales_per_worker | M2_dimensions | N=193,067 | R2=0.355 ===
+                coef      se       p
+SCI_supplier -0.0012  0.1350  0.9928
+SCI_internal  0.0100  0.1172  0.9319
+SCI_customer  0.0505  0.0313  0.1067
+SCI_digital   0.0602  0.0276  0.0289
+ln_size       0.2095  0.0872  0.0164
+ln_age        0.0332  0.0440  0.4512
+b2b           0.0039  0.0008  0.0000
+
+=== ln_va_per_worker | M1_overall | N=104,282 | R2=0.396 ===
+               coef      se       p
+SCI_overall  0.0578  0.1705  0.7344
+ln_size      0.1672  0.0547  0.0022
+ln_age      -0.0175  0.0112  0.1175
+b2b          0.0038  0.0006  0.0000
+
+=== ln_va_per_worker | M2_dimensions | N=90,100 | R2=0.374 ===
+                coef      se       p
+SCI_supplier -0.1975  0.1560  0.2055
+SCI_internal  0.0674  0.1075  0.5306
+SCI_customer -0.0101  0.0302  0.7384
+SCI_digital   0.0444  0.0273  0.1041
+ln_size       0.1598  0.0533  0.0027
+ln_age       -0.0229  0.0112  0.0402
+b2b           0.0045  0.0008  0.0000
+
+Saved results/table10_productivity_robustness.csv

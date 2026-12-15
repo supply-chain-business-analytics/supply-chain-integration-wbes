@@ -1,0 +1,54 @@
+
+=== emp_growth | M1_overall | N=239,120 | R2=0.061 ===
+               coef      se       p
+SCI_overall  0.0031  0.0042  0.4527
+ln_size      0.0171  0.0103  0.0976
+ln_age      -0.0484  0.0135  0.0004
+b2b         -0.0002  0.0002  0.2098
+
+=== emp_growth | M2_dimensions | N=202,354 | R2=0.062 ===
+                coef      se       p
+SCI_supplier -0.0033  0.0032  0.2945
+SCI_internal  0.0258  0.0049  0.0000
+SCI_customer  0.0045  0.0020  0.0261
+SCI_digital  -0.0049  0.0032  0.1219
+ln_size       0.0154  0.0105  0.1424
+ln_age       -0.0478  0.0132  0.0003
+b2b          -0.0002  0.0002  0.1617
+
+=== emp_growth | M3_moderation | N=236,207 | R2=0.061 ===
+                    coef      se       p
+SCI_overall       0.0051  0.0048  0.2820
+d30a              0.0020  0.0026  0.4320
+SCI_overall:d30a -0.0014  0.0027  0.6225
+ln_size           0.0163  0.0101  0.1076
+ln_age           -0.0479  0.0134  0.0003
+b2b              -0.0002  0.0002  0.2256
+
+=== sales_growth | M1_overall | N=212,257 | R2=0.096 ===
+               coef      se       p
+SCI_overall  0.0468  0.0115  0.0000
+ln_size     -0.0059  0.0086  0.4959
+ln_age      -0.0322  0.0199  0.1053
+b2b          0.0001  0.0004  0.8190
+
+=== sales_growth | M2_dimensions | N=181,909 | R2=0.098 ===
+                coef      se       p
+SCI_supplier  0.0119  0.0081  0.1439
+SCI_internal  0.0504  0.0096  0.0000
+SCI_customer  0.0164  0.0050  0.0011
+SCI_digital   0.0022  0.0015  0.1337
+ln_size      -0.0075  0.0080  0.3488
+ln_age       -0.0308  0.0195  0.1149
+b2b          -0.0001  0.0004  0.8507
+
+=== sales_growth | M3_moderation | N=209,955 | R2=0.100 ===
+                    coef      se       p
+SCI_overall       0.0463  0.0161  0.0040
+d30a             -0.0090  0.0026  0.0004
+SCI_overall:d30a  0.0028  0.0060  0.6427
+ln_size          -0.0054  0.0076  0.4813
+ln_age           -0.0314  0.0184  0.0875
+b2b               0.0001  0.0004  0.8100
+
+Saved results/table3_regressions.csv

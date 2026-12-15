@@ -1,0 +1,13 @@
+outcome,model,R2_mean,R2_sd,delta_R2_vs_controls,pct_gain
+sales_growth,Controls only,0.01541,0.00113,0.0,0.0
+sales_growth,Controls + Supplier,0.01736,0.00119,0.00195,12.64337
+sales_growth,Controls + Internal,0.01746,3e-05,0.00205,13.31033
+sales_growth,Controls + Customer,0.01706,0.00093,0.00165,10.70787
+sales_growth,Controls + Digital,0.01573,0.0006,0.00032,2.08568
+sales_growth,Full model (all SCI),0.02044,0.00077,0.00502,32.58547
+emp_growth,Controls only,0.05036,0.00097,0.0,0.0
+emp_growth,Controls + Supplier,0.05188,0.00165,0.00152,3.01813
+emp_growth,Controls + Internal,0.05278,0.00113,0.00242,4.81468
+emp_growth,Controls + Customer,0.05207,0.00146,0.00171,3.39762
+emp_growth,Controls + Digital,0.05257,0.0014,0.00221,4.38816
+emp_growth,Full model (all SCI),0.05656,0.00166,0.0062,12.31423

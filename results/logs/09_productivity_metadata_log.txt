@@ -1,0 +1,51 @@
+Rows: 291335 | Variables: 50
+idstd: unique firm identifier, use this variable to link to other Enterprise Survey dat
+country: country
+country_official: official country name
+year: Year of survey
+wt: weight according to median eligibility
+strata_all: strata unique across economies
+unitconverter: multiplier for numerical variables for consistency with the current LCU
+deflator_usd_adjust_d2: US GDP deflator from survey FY to 2009
+exrate_d2: exchange rate to USD, FY of survey
+d2_l1_year_perf_indicators: close year of last completed fiscal year
+d2_n3_last_month_fy_perf_ind: close month of last completed fiscal year
+isic: isic code, based on d1a2
+sector_MS: Sector: Manufacturing or Services
+income: income group, based on the WB classification
+d2_orig: original value of d2, before removal of special codes and outliers
+n2a_orig: original value of n2a, before removal of special codes and outliers
+n2e_orig: original value of n2e, before removal of special codes and outliers
+n2i_orig: original value of n2i, before removal of special codes and outliers
+l1_orig: original value of l1, before removal of special codes and outliers
+n7a_orig: original value of n7a, before removal of special codes and outliers
+d2_outlier_check: outlier check of d2 as described in the methodological note
+n2a_outlier_check: outlier check of n2a as described in the methodological note
+n2e_outlier_check: outlier check of n2e as described in the methodological note
+n7a_outlier_check: outlier check of n7a as described in the methodological note
+n2i_outlier_check: outlier check of n2i as described in the methodological note
+l1_outlier_check: outlier check of l1 as described in the methodological note
+n2a_VA_outlier_check: outlier check of ratio of n2a and d2 as described in the methodological note
+n7a_VA_outlier_check: outlier check of ratio of n7a and d2 as described in the methodological note
+d2: in last fiscal year, what were this establishment’s total annual sales?
+l1: num. permanent, full-time employees at end of last fiscal year
+n2a: total labor cost (incl. wages, salaries, bonuses, etc) in last fiscal year
+n2e: cost of raw materials and intermediate goods used in prod. in last fiscal year
+n2i: total annual cost of finished goods/materials bought to resell in last fiscal yr
+n7a: cost for establishment to re-purchase all of its machinery
+d2_gdp09: deflated d2, in 2009 USD
+n2e_gdp09: deflated n2e, in 2009 USD
+n2a_gdp09: deflated n2a, in 2009 USD
+n7a_gdp09: deflated n7a, in 2009 USD
+n2i_gdp09: deflated n2i, in 2009 USD
+n2a_d2: cost of labor per unit of sales
+n2a_VA: cost of labor per unit of value added
+n2e_d2: cost of inputs per unit of sales
+n2i_d2: cost of finished goods per unit of sales
+n7a_d2: cost of capital per unit of sales
+n7a_VA: cost of capital per unit of value added
+d2_n2a: sales per labor cost
+d2_l1: sales per worker (in USD 2009)
+VA_l1: value added per worker (in USD 2009)
+d2_n2e: sales per cost of inputs
+d2_n2i: sales per cost of finished goods

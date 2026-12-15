@@ -1,0 +1,23 @@
+feature,mean_abs_SHAP
+Firm age (log),0.04239
+Firm size (log),0.03388
+Survey year,0.01151
+Sector,0.00969
+Product innovation,0.00783
+Formal training,0.00593
+Region,0.00585
+Quality certification,0.0047
+E-mail with clients/suppliers,0.0044
+Process innovation,0.00429
+Foreign ownership %,0.00414
+Foreign inputs share,0.00409
+Export share,0.00361
+Foreign licensed technology,0.00324
+Customs obstacle,0.00282
+Supplier/customer credit,0.00269
+Transport obstacle,0.00267
+R&D spending,0.00249
+Website,0.00204
+Power outages,0.00186
+Part of larger firm,0.00141
+Exporter,0.00044

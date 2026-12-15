@@ -1,0 +1,3 @@
+outcome,N_train,N_test,R2_test,RMSE_test
+sales_growth,189546,47387,0.0219,0.4721
+emp_growth,215691,53923,0.0584,0.3176

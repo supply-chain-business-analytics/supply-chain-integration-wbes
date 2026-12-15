@@ -1,0 +1,156 @@
+{
+ "region": {
+  "1": "AFR",
+  "2": "EAP",
+  "3": "ECA",
+  "4": "LAC",
+  "5": "MENAAP",
+  "6": "SAR",
+  "7": "NA"
+ },
+ "size": {
+  "1": "small(<20)",
+  "2": "medium(20-99)",
+  "3": "large(100 and over)"
+ },
+ "a7": {
+  "1": "Yes",
+  "2": "No, a firm on its own"
+ },
+ "b1": {
+  "1": "Shareholding company with shares trade in the stock market",
+  "2": "Shareholding company with non-traded shares or shares traded",
+  "3": "Sole proprietorship",
+  "4": "Partnership",
+  "5": "Limited partnership",
+  "6": "OTHER (SPONTANEOUS-SPECIFY) b1x",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "b8": {
+  "1": "Yes",
+  "2": "No",
+  "6": "STILL IN PROCESS",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "c1": {
+  "-9": "don't know",
+  "1": "yes",
+  "2": "no"
+ },
+ "c2": {
+  "-9": "don't know"
+ },
+ "c6": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "c22a": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "c22b": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "c23": {
+  "-9": "Don't know",
+  "-8": "Refused",
+  "1": "Yes",
+  "2": "No"
+ },
+ "c24b": {
+  "-9": "Do Not Know",
+  "-7": "Does Not Apply"
+ },
+ "c24c": {
+  "-9": "Do Not Know",
+  "-7": "Does Not Apply"
+ },
+ "d2a1": {
+  "-9": "Don't know (spontaneous)",
+  "-7": "Establishment was not in business"
+ },
+ "d13": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "d30a": {
+  "1": "Minor obstacle",
+  "2": "Moderate obstacle",
+  "3": "Major obstacle",
+  "4": "Very Severe Obstacle",
+  "7": "DOES NOT APPLY",
+  "9": "DON'T KNOW",
+  "10": "No obstacle"
+ },
+ "d30b": {
+  "1": "Minor obstacle",
+  "2": "Moderate obstacle",
+  "3": "Major obstacle",
+  "4": "Very Severe Obstacle",
+  "7": "DOES NOT APPLY",
+  "9": "DON'T KNOW",
+  "10": "No obstacle"
+ },
+ "e3": {
+  "-9": "don't know",
+  "1": "increased",
+  "2": "remained the same",
+  "3": "decreased"
+ },
+ "e6": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "h1": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "h8": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ },
+ "k33": {
+  "-9": "Don't know (spontaneous)"
+ },
+ "k38": {
+  "-9": "Don't know (spontaneous)"
+ },
+ "k30": {
+  "1": "Minor obstacle",
+  "2": "Moderate obstacle",
+  "3": "Major obstacle",
+  "4": "Very Severe Obstacle",
+  "7": "DOES NOT APPLY",
+  "9": "DON'T KNOW",
+  "10": "No obstacle"
+ },
+ "r2": {
+  "-9": "Don't know (spontaneous)",
+  "1": "Yes",
+  "2": "No"
+ },
+ "r3": {
+  "-9": "Don't know (spontaneous)",
+  "1": "1-2 indicators",
+  "2": "3-9 indicators",
+  "3": "10 or more indicators"
+ },
+ "r4": {
+  "-9": "Don't know (spontaneous)",
+  "1": "Yes",
+  "2": "No"
+ },
+ "l10": {
+  "1": "Yes",
+  "2": "No",
+  "9": "DON'T KNOW (SPONTANEOUS)"
+ }
+}
