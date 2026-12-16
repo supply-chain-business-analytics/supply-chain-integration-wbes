@@ -12,7 +12,8 @@ The study examines whether, which and under what conditions supply chain integra
 - construct-level SHAP and SHAP interaction values (complementarities between SCI dimensions),
 - a growth-targeting (lift) analysis,
 - SHAP stability, model benchmarking and calibration checks,
-- quantile regressions with survey fixed effects (Canay two-step).
+- quantile regressions with survey fixed effects (Canay two-step),
+- measurement, coefficient-stability (Oster) and survey-weighting checks, and directional tests of capability sequencing.
 
 ## Key findings
 - **Internal integration** (quality certification, training, product/process innovation, R&D) is the strongest and most consistent correlate of growth, concentrated in small and medium-sized firms.
@@ -20,7 +21,7 @@ The study examines whether, which and under what conditions supply chain integra
 - **Supplier integration** has no linear effect but a non-linear, variance-increasing effect revealed by SHAP.
 - Adding SCI improves out-of-sample prediction by about **33%** (sales growth) and **12%** (employment growth).
 - SCI is associated with growth rather than labour-productivity levels; digital integration is the exception.
-- The strongest complementarity is between **internal and supplier integration** (SHAP interaction values).
+- Internal × supplier integration is the largest SHAP interaction, but directional tests point to substitution: supplier integration is associated with sales growth mainly where internal integration is weak.
 - The internal-integration association grows towards the upper tail of the growth distribution (quantile regression).
 
 ## Data (not included)
@@ -36,7 +37,7 @@ Documentation: https://microdata.worldbank.org/index.php/catalog/enterprise_surv
 ## Repository structure
 | Folder | Contents |
 |---|---|
-| code/ | Analysis scripts 01–12 (run in order) |
+| code/ | Analysis scripts 01–14 (run in order) |
 | results/ | Aggregate tables (CSV), codebook files |
 | results/figures/ | SHAP summary, dependence, interaction, gains, calibration and quantile plots (300 dpi) |
 | results/logs/ | Full console output of every script |
@@ -56,6 +57,8 @@ python code/09_productivity_robustness.py
 python code/10_shap_interactions_targeting.py
 python code/11_stability_benchmark.py
 python code/12_quantile_regression.py
+python code/13_reviewer_robustness.py
+python code/14_sequencing_tests.py
 ~~~
 Python 3.12; random seed 42; runtime about 30–45 minutes on a laptop CPU.
 
@@ -71,6 +74,8 @@ Python 3.12; random seed 42; runtime about 30–45 minutes on a laptop CPU.
 | 10_shap_interactions_targeting.py | table11–table13, interaction and gains figures | Construct-level SHAP, complementarities, targeting |
 | 11_stability_benchmark.py | table14–table16, calibration figures | SHAP stability, model benchmark, calibration |
 | 12_quantile_regression.py | table17, quantile figures | Quantile regression |
+| 13_reviewer_robustness.py | table18–table23 | Alternative SCI measures, Oster bounds, survey-weighted XGBoost and quantile regressions, multiple-testing corrections |
+| 14_sequencing_tests.py | table24 | Directional tests of capability sequencing |
 
 ## Licence
 Code: MIT. Data: World Bank Enterprise Surveys terms of use.
