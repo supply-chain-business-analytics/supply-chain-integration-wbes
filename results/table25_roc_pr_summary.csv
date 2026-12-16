@@ -1,0 +1,7 @@
+outcome,model,AUC,AP,prevalence,N_test,AUC_CI_low,AUC_CI_high,AP_CI_low,AP_CI_high,bootstrap_reps
+sales_growth,Controls only,0.5917,0.1665,0.1,47387,,,,,
+sales_growth,Full model (with SCI),0.5997,0.1746,0.1,47387,,,,,
+sales_growth,Difference (full - controls),0.008,0.0081,,47387,0.0023,0.0147,0.0037,0.0128,500.0
+emp_growth,Controls only,0.6249,0.1884,0.1,53923,,,,,
+emp_growth,Full model (with SCI),0.6337,0.1964,0.1,53923,,,,,
+emp_growth,Difference (full - controls),0.0088,0.0081,,53923,0.0053,0.0125,0.0044,0.0121,500.0
