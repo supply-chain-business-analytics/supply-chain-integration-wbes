@@ -1,0 +1,5 @@
+outcome,model,R2_test_unweighted,R2_test_weighted,share_supplier,share_internal,share_customer,share_digital,spearman_all_features,spearman_SCI_items
+sales_growth,unweighted,0.0219,0.007,0.0979,0.217,0.0392,0.0657,,
+sales_growth,survey-weighted,0.0055,0.0033,0.1059,0.1993,0.046,0.0621,0.894,0.888
+emp_growth,unweighted,0.0584,0.0575,0.0618,0.1559,0.025,0.0397,,
+emp_growth,survey-weighted,0.0274,0.0452,0.0859,0.146,0.0228,0.0523,0.635,0.559

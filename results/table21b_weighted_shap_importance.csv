@@ -1,0 +1,45 @@
+outcome,feature,mean_abs_SHAP_unweighted,mean_abs_SHAP_weighted
+sales_growth,Foreign inputs share,0.00707,0.00904
+sales_growth,Supplier/customer credit,0.00484,0.00768
+sales_growth,Foreign licensed technology,0.00304,0.00369
+sales_growth,Quality certification,0.00239,0.0033
+sales_growth,Formal training,0.0099,0.01145
+sales_growth,Product innovation,0.01013,0.01034
+sales_growth,Process innovation,0.00566,0.00686
+sales_growth,R&D spending,0.00505,0.00647
+sales_growth,Export share,0.0053,0.0081
+sales_growth,Exporter,0.0007,0.00076
+sales_growth,Website,0.005,0.0065
+sales_growth,E-mail with clients/suppliers,0.00503,0.00547
+sales_growth,Transport obstacle,0.00358,0.0096
+sales_growth,Customs obstacle,0.00508,0.00684
+sales_growth,Power outages,0.00254,0.0042
+sales_growth,Firm size (log),0.01305,0.01391
+sales_growth,Firm age (log),0.036,0.03112
+sales_growth,Foreign ownership %,0.00283,0.0024
+sales_growth,Part of larger firm,0.00209,0.00472
+sales_growth,Sector,0.00789,0.01058
+sales_growth,Region,0.0063,0.01309
+sales_growth,Survey year,0.00925,0.01664
+emp_growth,Foreign inputs share,0.00409,0.00573
+emp_growth,Supplier/customer credit,0.00269,0.00508
+emp_growth,Foreign licensed technology,0.00324,0.00264
+emp_growth,Quality certification,0.0047,0.0026
+emp_growth,Formal training,0.00593,0.0071
+emp_growth,Product innovation,0.00783,0.00582
+emp_growth,Process innovation,0.00429,0.00435
+emp_growth,R&D spending,0.00249,0.00296
+emp_growth,Export share,0.00361,0.00324
+emp_growth,Exporter,0.00044,0.00034
+emp_growth,Website,0.00204,0.00397
+emp_growth,E-mail with clients/suppliers,0.0044,0.00421
+emp_growth,Transport obstacle,0.00267,0.00585
+emp_growth,Customs obstacle,0.00282,0.00724
+emp_growth,Power outages,0.00186,0.00379
+emp_growth,Firm size (log),0.03388,0.02218
+emp_growth,Firm age (log),0.04239,0.0337
+emp_growth,Foreign ownership %,0.00414,0.00237
+emp_growth,Part of larger firm,0.00141,0.00449
+emp_growth,Sector,0.00969,0.01167
+emp_growth,Region,0.00585,0.00726
+emp_growth,Survey year,0.01151,0.00982

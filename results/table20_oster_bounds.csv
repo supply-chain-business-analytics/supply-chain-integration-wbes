@@ -1,0 +1,9 @@
+outcome,term,beta_short,R2_short,beta_full,R2_full,Rmax,delta_for_beta0,beta_star_delta1
+sales_growth,SCI_supplier,0.01187,0.08723,0.0119,0.09759,0.12687,-156.45874,0.01197
+sales_growth,SCI_internal,0.04231,0.08723,0.05041,0.09759,0.12687,-2.20341,0.07329
+sales_growth,SCI_customer,0.0118,0.08723,0.01638,0.09759,0.12687,-1.26568,0.02933
+sales_growth,SCI_digital,-0.0002,0.08723,0.0022,0.09759,0.12687,-0.32384,0.00901
+emp_growth,SCI_supplier,-0.00556,0.03044,-0.00333,0.06166,0.08016,2.52031,-0.00201
+emp_growth,SCI_internal,0.0255,0.03044,0.02584,0.06166,0.08016,-127.79923,0.02605
+emp_growth,SCI_customer,0.00114,0.03044,0.00449,0.06166,0.08016,-2.25996,0.00648
+emp_growth,SCI_digital,-0.00498,0.03044,-0.00491,0.06166,0.08016,106.12934,-0.00486

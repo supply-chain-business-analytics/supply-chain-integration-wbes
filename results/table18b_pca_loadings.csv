@@ -1,0 +1,13 @@
+dimension,item,loading,variance_share_PC1,N_complete
+supplier,Foreign inputs share,0.708,0.391,197625
+supplier,Supplier/customer credit,0.153,0.391,197625
+supplier,Foreign licensed technology,0.69,0.391,197625
+internal,Quality certification,0.328,0.422,229469
+internal,Formal training,0.421,0.422,229469
+internal,Product innovation,0.491,0.422,229469
+internal,Process innovation,0.489,0.422,229469
+internal,R&D spending,0.484,0.422,229469
+customer,Export share,0.707,0.877,288799
+customer,Exporter,0.707,0.877,288799
+digital,Website,0.709,0.756,135392
+digital,E-mail with clients/suppliers,0.705,0.756,135392

@@ -1,0 +1,34 @@
+
+=== sales_growth | interaction model | N=181,909 ===
+                             coef      se       p
+SCI_internal               0.0470  0.0079  0.0000
+SCI_supplier               0.0073  0.0064  0.2523
+SCI_customer               0.0170  0.0051  0.0009
+SCI_digital                0.0005  0.0020  0.7784
+SCI_internal:SCI_supplier -0.0254  0.0149  0.0894
+SCI_internal:SCI_customer  0.0012  0.0073  0.8663
+SCI_internal:SCI_digital  -0.0031  0.0033  0.3441
+sales_growth | internal tercile = Low    | N= 60,637 | supplier=+0.0183*  customer=+0.0262*  digital=+0.0025 
+sales_growth | internal tercile = Medium | N= 60,636 | supplier=+0.0178   customer=+0.0066   digital=-0.0031 
+sales_growth | internal tercile = High   | N= 60,636 | supplier=-0.0115   customer=+0.0227*  digital=+0.0163*
+sales_growth | SCI_supplier  | High - Low = -0.0299 (se 0.0174, p = 0.086)
+sales_growth | SCI_customer  | High - Low = -0.0035 (se 0.0142, p = 0.804)
+sales_growth | SCI_digital   | High - Low = +0.0139 (se 0.0062, p = 0.024)
+
+=== emp_growth | interaction model | N=202,354 ===
+                             coef      se       p
+SCI_internal               0.0270  0.0048  0.0000
+SCI_supplier              -0.0039  0.0036  0.2790
+SCI_customer               0.0052  0.0019  0.0069
+SCI_digital               -0.0076  0.0039  0.0518
+SCI_internal:SCI_supplier -0.0035  0.0068  0.6032
+SCI_internal:SCI_customer -0.0046  0.0053  0.3885
+SCI_internal:SCI_digital  -0.0055  0.0048  0.2578
+emp_growth   | internal tercile = Low    | N= 67,452 | supplier=-0.0051   customer=+0.0138*  digital=-0.0027 
+emp_growth   | internal tercile = Medium | N= 67,451 | supplier=+0.0041   customer=-0.0024   digital=-0.0070*
+emp_growth   | internal tercile = High   | N= 67,451 | supplier=-0.0111   customer=+0.0050   digital=-0.0126 
+emp_growth   | SCI_supplier  | High - Low = -0.0060 (se 0.0104, p = 0.563)
+emp_growth   | SCI_customer  | High - Low = -0.0088 (se 0.0076, p = 0.245)
+emp_growth   | SCI_digital   | High - Low = -0.0099 (se 0.0093, p = 0.288)
+
+Saved results/table24_sequencing_tests.csv

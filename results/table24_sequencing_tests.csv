@@ -1,0 +1,39 @@
+outcome,model,group,term,coef,se,p,N
+sales_growth,Interaction model,All,SCI_internal,0.04705,0.0079,0.0,181909.0
+sales_growth,Interaction model,All,SCI_supplier,0.00727,0.00635,0.2523,181909.0
+sales_growth,Interaction model,All,SCI_customer,0.01697,0.00513,0.00093,181909.0
+sales_growth,Interaction model,All,SCI_digital,0.00055,0.00195,0.77838,181909.0
+sales_growth,Interaction model,All,SCI_internal:SCI_supplier,-0.02538,0.01494,0.08937,181909.0
+sales_growth,Interaction model,All,SCI_internal:SCI_customer,0.00124,0.00735,0.86629,181909.0
+sales_growth,Interaction model,All,SCI_internal:SCI_digital,-0.00314,0.00332,0.34407,181909.0
+sales_growth,Split by internal-integration tercile,Low,SCI_supplier,0.01834,0.00842,0.02941,60637.0
+sales_growth,Split by internal-integration tercile,Low,SCI_customer,0.02619,0.01092,0.01643,60637.0
+sales_growth,Split by internal-integration tercile,Low,SCI_digital,0.00246,0.00157,0.11704,60637.0
+sales_growth,Split by internal-integration tercile,Medium,SCI_supplier,0.01776,0.01237,0.15115,60636.0
+sales_growth,Split by internal-integration tercile,Medium,SCI_customer,0.00657,0.0066,0.31998,60636.0
+sales_growth,Split by internal-integration tercile,Medium,SCI_digital,-0.00307,0.00364,0.3987,60636.0
+sales_growth,Split by internal-integration tercile,High,SCI_supplier,-0.01152,0.01519,0.4485,60636.0
+sales_growth,Split by internal-integration tercile,High,SCI_customer,0.02266,0.00912,0.013,60636.0
+sales_growth,Split by internal-integration tercile,High,SCI_digital,0.01632,0.00595,0.00607,60636.0
+sales_growth,High minus Low tercile,High-Low,SCI_supplier,-0.02985,0.01737,0.08569,
+sales_growth,High minus Low tercile,High-Low,SCI_customer,-0.00353,0.01423,0.80394,
+sales_growth,High minus Low tercile,High-Low,SCI_digital,0.01386,0.00615,0.0243,
+emp_growth,Interaction model,All,SCI_internal,0.027,0.00476,0.0,202354.0
+emp_growth,Interaction model,All,SCI_supplier,-0.00385,0.00356,0.27904,202354.0
+emp_growth,Interaction model,All,SCI_customer,0.00518,0.00192,0.00688,202354.0
+emp_growth,Interaction model,All,SCI_digital,-0.00758,0.0039,0.05179,202354.0
+emp_growth,Interaction model,All,SCI_internal:SCI_supplier,-0.00352,0.00678,0.60324,202354.0
+emp_growth,Interaction model,All,SCI_internal:SCI_customer,-0.00456,0.00529,0.38848,202354.0
+emp_growth,Interaction model,All,SCI_internal:SCI_digital,-0.00548,0.00484,0.25783,202354.0
+emp_growth,Split by internal-integration tercile,Low,SCI_supplier,-0.00507,0.00363,0.1623,67452.0
+emp_growth,Split by internal-integration tercile,Low,SCI_customer,0.0138,0.00424,0.00115,67452.0
+emp_growth,Split by internal-integration tercile,Low,SCI_digital,-0.00271,0.00503,0.59091,67452.0
+emp_growth,Split by internal-integration tercile,Medium,SCI_supplier,0.00412,0.00592,0.48591,67451.0
+emp_growth,Split by internal-integration tercile,Medium,SCI_customer,-0.00237,0.00426,0.57885,67451.0
+emp_growth,Split by internal-integration tercile,Medium,SCI_digital,-0.00704,0.00289,0.01494,67451.0
+emp_growth,Split by internal-integration tercile,High,SCI_supplier,-0.01108,0.00972,0.25434,67451.0
+emp_growth,Split by internal-integration tercile,High,SCI_customer,0.00501,0.00625,0.42277,67451.0
+emp_growth,Split by internal-integration tercile,High,SCI_digital,-0.01258,0.00782,0.10746,67451.0
+emp_growth,High minus Low tercile,High-Low,SCI_supplier,-0.00601,0.01038,0.56257,
+emp_growth,High minus Low tercile,High-Low,SCI_customer,-0.00879,0.00755,0.24464,
+emp_growth,High minus Low tercile,High-Low,SCI_digital,-0.00988,0.0093,0.28807,

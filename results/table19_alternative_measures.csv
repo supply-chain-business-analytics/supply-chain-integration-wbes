@@ -1,0 +1,111 @@
+outcome,spec,term,coef,se,p,N,R2
+sales_growth,Baseline (equal-weight indices),SCI_supplier,0.0119,0.00814,0.14392,181909,0.09759
+sales_growth,Baseline (equal-weight indices),SCI_internal,0.05041,0.00958,0.0,181909,0.09759
+sales_growth,Baseline (equal-weight indices),SCI_customer,0.01638,0.00501,0.00108,181909,0.09759
+sales_growth,Baseline (equal-weight indices),SCI_digital,0.0022,0.00147,0.13366,181909,0.09759
+sales_growth,Supplier: foreign inputs only,z_fi_share,0.00363,0.00556,0.51365,170652,0.09702
+sales_growth,Supplier: foreign inputs only,SCI_internal,0.05252,0.0101,0.0,170652,0.09702
+sales_growth,Supplier: foreign inputs only,SCI_customer,0.01701,0.00488,0.0005,170652,0.09702
+sales_growth,Supplier: foreign inputs only,SCI_digital,0.00229,0.00149,0.12407,170652,0.09702
+sales_growth,Supplier: without trade credit,SUP_noCredit,0.00382,0.00662,0.56393,182983,0.09724
+sales_growth,Supplier: without trade credit,SCI_internal,0.05131,0.00948,0.0,182983,0.09724
+sales_growth,Supplier: without trade credit,SCI_customer,0.01716,0.00496,0.00054,182983,0.09724
+sales_growth,Supplier: without trade credit,SCI_digital,0.00223,0.00148,0.13305,182983,0.09724
+sales_growth,Supplier: first principal component,PC_supplier,0.00315,0.0059,0.5931,154887,0.09731
+sales_growth,Supplier: first principal component,SCI_internal,0.05431,0.01078,0.0,154887,0.09731
+sales_growth,Supplier: first principal component,SCI_customer,0.0149,0.00434,0.00059,154887,0.09731
+sales_growth,Supplier: first principal component,SCI_digital,0.00166,0.00103,0.10811,154887,0.09731
+sales_growth,Supplier: items entered separately,z_fi_share,0.00091,0.00493,0.85407,154887,0.09761
+sales_growth,Supplier: items entered separately,z_k3f_share,0.00686,0.00183,0.00018,154887,0.09761
+sales_growth,Supplier: items entered separately,z_e6,0.00072,0.00352,0.83694,154887,0.09761
+sales_growth,Supplier: items entered separately,SCI_internal,0.05387,0.01097,0.0,154887,0.09761
+sales_growth,Supplier: items entered separately,SCI_customer,0.01486,0.00425,0.00047,154887,0.09761
+sales_growth,Supplier: items entered separately,SCI_digital,0.00178,0.00101,0.07737,154887,0.09761
+sales_growth,Internal: first principal component,SCI_supplier,0.01201,0.00819,0.14287,176788,0.09731
+sales_growth,Internal: first principal component,PC_internal,0.0336,0.00658,0.0,176788,0.09731
+sales_growth,Internal: first principal component,SCI_customer,0.01729,0.00517,0.00082,176788,0.09731
+sales_growth,Internal: first principal component,SCI_digital,0.00213,0.00146,0.14432,176788,0.09731
+sales_growth,Customer: export share only,SCI_supplier,0.0122,0.00813,0.13353,181909,0.09779
+sales_growth,Customer: export share only,SCI_internal,0.05085,0.00929,0.0,181909,0.09779
+sales_growth,Customer: export share only,z_ex_share,0.01812,0.00501,0.0003,181909,0.09779
+sales_growth,Customer: export share only,SCI_digital,0.00227,0.00149,0.12862,181909,0.09779
+sales_growth,Customer: exporter dummy only,SCI_supplier,0.01229,0.00806,0.12758,181909,0.09725
+sales_growth,Customer: exporter dummy only,SCI_internal,0.05099,0.00992,0.0,181909,0.09725
+sales_growth,Customer: exporter dummy only,exporter,0.02576,0.0097,0.00793,181909,0.09725
+sales_growth,Customer: exporter dummy only,SCI_digital,0.00224,0.00147,0.12789,181909,0.09725
+sales_growth,Digital: items entered separately,SCI_supplier,0.00646,0.01669,0.6987,48028,0.12312
+sales_growth,Digital: items entered separately,SCI_internal,0.03888,0.00805,0.0,48028,0.12312
+sales_growth,Digital: items entered separately,SCI_customer,0.0306,0.00985,0.0019,48028,0.12312
+sales_growth,Digital: items entered separately,z_c22b,0.00838,0.00485,0.08394,48028,0.12312
+sales_growth,Digital: items entered separately,z_c22a,-0.00925,0.01286,0.4722,48028,0.12312
+sales_growth,All dimensions: principal components,PC_supplier,0.01156,0.01538,0.45244,32086,0.11028
+sales_growth,All dimensions: principal components,PC_internal,0.03457,0.00413,0.0,32086,0.11028
+sales_growth,All dimensions: principal components,PC_customer,0.03013,0.00837,0.00032,32086,0.11028
+sales_growth,All dimensions: principal components,PC_digital,-0.00298,0.01085,0.78361,32086,0.11028
+sales_growth,Item level: all 12 items,z_fi_share,0.00594,0.01338,0.65709,32086,0.12306
+sales_growth,Item level: all 12 items,z_k3f_share,-0.00549,0.00736,0.45619,32086,0.12306
+sales_growth,Item level: all 12 items,z_e6,0.01143,0.00567,0.04384,32086,0.12306
+sales_growth,Item level: all 12 items,z_b8,-0.03075,0.00449,0.0,32086,0.12306
+sales_growth,Item level: all 12 items,z_l10,0.01004,0.00683,0.14146,32086,0.12306
+sales_growth,Item level: all 12 items,z_h1,0.03894,0.01424,0.00624,32086,0.12306
+sales_growth,Item level: all 12 items,z_h5,-0.01578,0.01387,0.25499,32086,0.12306
+sales_growth,Item level: all 12 items,z_h8,0.02274,0.00472,0.0,32086,0.12306
+sales_growth,Item level: all 12 items,z_ex_share,-0.00042,0.00559,0.94045,32086,0.12306
+sales_growth,Item level: all 12 items,z_exporter,0.03018,0.00588,0.0,32086,0.12306
+sales_growth,Item level: all 12 items,z_c22b,0.02155,0.00501,2e-05,32086,0.12306
+sales_growth,Item level: all 12 items,z_c22a,-0.01336,0.00798,0.09402,32086,0.12306
+emp_growth,Baseline (equal-weight indices),SCI_supplier,-0.00333,0.00317,0.29451,202354,0.06166
+emp_growth,Baseline (equal-weight indices),SCI_internal,0.02584,0.00488,0.0,202354,0.06166
+emp_growth,Baseline (equal-weight indices),SCI_customer,0.00449,0.00202,0.0261,202354,0.06166
+emp_growth,Baseline (equal-weight indices),SCI_digital,-0.00491,0.00317,0.12188,202354,0.06166
+emp_growth,Supplier: foreign inputs only,z_fi_share,-7e-05,0.00338,0.98307,188197,0.06102
+emp_growth,Supplier: foreign inputs only,SCI_internal,0.02651,0.00439,0.0,188197,0.06102
+emp_growth,Supplier: foreign inputs only,SCI_customer,0.00395,0.00204,0.05289,188197,0.06102
+emp_growth,Supplier: foreign inputs only,SCI_digital,-0.00496,0.00316,0.11641,188197,0.06102
+emp_growth,Supplier: without trade credit,SUP_noCredit,-0.00032,0.00474,0.94611,203931,0.06181
+emp_growth,Supplier: without trade credit,SCI_internal,0.02521,0.00444,0.0,203931,0.06181
+emp_growth,Supplier: without trade credit,SCI_customer,0.00436,0.00195,0.02555,203931,0.06181
+emp_growth,Supplier: without trade credit,SCI_digital,-0.00493,0.00313,0.11488,203931,0.06181
+emp_growth,Supplier: first principal component,PC_supplier,-0.00198,0.00378,0.60011,169663,0.06208
+emp_growth,Supplier: first principal component,SCI_internal,0.02867,0.00381,0.0,169663,0.06208
+emp_growth,Supplier: first principal component,SCI_customer,0.00314,0.00196,0.10862,169663,0.06208
+emp_growth,Supplier: first principal component,SCI_digital,-0.00479,0.00311,0.12362,169663,0.06208
+emp_growth,Supplier: items entered separately,z_fi_share,-0.00197,0.00369,0.59375,169663,0.06216
+emp_growth,Supplier: items entered separately,z_k3f_share,-0.00269,0.00277,0.33183,169663,0.06216
+emp_growth,Supplier: items entered separately,z_e6,-0.00013,0.00284,0.9627,169663,0.06216
+emp_growth,Supplier: items entered separately,SCI_internal,0.02875,0.00404,0.0,169663,0.06216
+emp_growth,Supplier: items entered separately,SCI_customer,0.00327,0.00201,0.10462,169663,0.06216
+emp_growth,Supplier: items entered separately,SCI_digital,-0.00482,0.00304,0.11356,169663,0.06216
+emp_growth,Internal: first principal component,SCI_supplier,-0.00413,0.00315,0.18999,196008,0.06217
+emp_growth,Internal: first principal component,PC_internal,0.01824,0.0031,0.0,196008,0.06217
+emp_growth,Internal: first principal component,SCI_customer,0.00491,0.00194,0.01138,196008,0.06217
+emp_growth,Internal: first principal component,SCI_digital,-0.00511,0.00338,0.13117,196008,0.06217
+emp_growth,Customer: export share only,SCI_supplier,-0.00325,0.00317,0.30543,202354,0.06169
+emp_growth,Customer: export share only,SCI_internal,0.02598,0.00498,0.0,202354,0.06169
+emp_growth,Customer: export share only,z_ex_share,0.00494,0.00231,0.03247,202354,0.06169
+emp_growth,Customer: export share only,SCI_digital,-0.00489,0.00317,0.12355,202354,0.06169
+emp_growth,Customer: exporter dummy only,SCI_supplier,-0.00322,0.0032,0.31409,202354,0.06162
+emp_growth,Customer: exporter dummy only,SCI_internal,0.02599,0.00476,0.0,202354,0.06162
+emp_growth,Customer: exporter dummy only,exporter,0.00713,0.00443,0.10735,202354,0.06162
+emp_growth,Customer: exporter dummy only,SCI_digital,-0.00489,0.00315,0.12067,202354,0.06162
+emp_growth,Digital: items entered separately,SCI_supplier,-0.00036,0.00555,0.94854,58955,0.11948
+emp_growth,Digital: items entered separately,SCI_internal,0.01631,0.00504,0.00121,58955,0.11948
+emp_growth,Digital: items entered separately,SCI_customer,-0.00448,0.00441,0.3097,58955,0.11948
+emp_growth,Digital: items entered separately,z_c22b,0.0055,0.00812,0.49821,58955,0.11948
+emp_growth,Digital: items entered separately,z_c22a,0.00335,0.00512,0.5129,58955,0.11948
+emp_growth,All dimensions: principal components,PC_supplier,0.00032,0.00498,0.94799,38631,0.12681
+emp_growth,All dimensions: principal components,PC_internal,0.01174,0.00379,0.00196,38631,0.12681
+emp_growth,All dimensions: principal components,PC_customer,-0.00725,0.00307,0.01801,38631,0.12681
+emp_growth,All dimensions: principal components,PC_digital,0.01843,0.00931,0.04776,38631,0.12681
+emp_growth,Item level: all 12 items,z_fi_share,0.00429,0.00781,0.58251,38631,0.12946
+emp_growth,Item level: all 12 items,z_k3f_share,-0.00373,0.00457,0.41503,38631,0.12946
+emp_growth,Item level: all 12 items,z_e6,-0.001,0.00216,0.64276,38631,0.12946
+emp_growth,Item level: all 12 items,z_b8,-0.00331,0.00552,0.54865,38631,0.12946
+emp_growth,Item level: all 12 items,z_l10,0.00419,0.00425,0.3239,38631,0.12946
+emp_growth,Item level: all 12 items,z_h1,0.01494,0.00566,0.00828,38631,0.12946
+emp_growth,Item level: all 12 items,z_h5,-0.00538,0.00795,0.49854,38631,0.12946
+emp_growth,Item level: all 12 items,z_h8,0.00288,0.00254,0.25694,38631,0.12946
+emp_growth,Item level: all 12 items,z_ex_share,-0.01792,0.00519,0.00056,38631,0.12946
+emp_growth,Item level: all 12 items,z_exporter,0.00945,0.00345,0.00618,38631,0.12946
+emp_growth,Item level: all 12 items,z_c22b,0.00959,0.00469,0.04103,38631,0.12946
+emp_growth,Item level: all 12 items,z_c22a,0.01429,0.00861,0.09701,38631,0.12946
