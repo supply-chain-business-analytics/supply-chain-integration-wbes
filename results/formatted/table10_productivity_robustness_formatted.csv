@@ -1,0 +1,23 @@
+outcome,model,term,coef,se,p,N,R2,ci_low,ci_high,p_fmt,ci_fmt,se_suspect
+ln_sales_per_worker,M1_overall,SCI_overall,0.1979,0.185,0.2848,224174,0.3665,-0.1647,0.5605,0.28,"[-0.165, 0.560]",False
+ln_sales_per_worker,M1_overall,ln_size,0.1993,0.0914,0.0292,224174,0.3665,0.0202,0.3784,0.03,"[0.020, 0.378]",False
+ln_sales_per_worker,M1_overall,ln_age,0.0347,0.0442,0.4328,224174,0.3665,-0.0519,0.1213,0.43,"[-0.052, 0.121]",False
+ln_sales_per_worker,M1_overall,b2b,0.0035,0.0006,0.0,224174,0.3665,0.0023,0.0047,< 0.001,"[0.002, 0.005]",False
+ln_sales_per_worker,M2_dimensions,SCI_supplier,-0.0012,0.135,0.9928,193067,0.3553,-0.2658,0.2634,0.99,"[-0.266, 0.263]",False
+ln_sales_per_worker,M2_dimensions,SCI_internal,0.01,0.1172,0.9319,193067,0.3553,-0.2197,0.2397,0.93,"[-0.220, 0.240]",False
+ln_sales_per_worker,M2_dimensions,SCI_customer,0.0505,0.0313,0.1067,193067,0.3553,-0.0108,0.1118,0.11,"[-0.011, 0.112]",False
+ln_sales_per_worker,M2_dimensions,SCI_digital,0.0602,0.0276,0.0289,193067,0.3553,0.0061,0.1143,0.03,"[0.006, 0.114]",False
+ln_sales_per_worker,M2_dimensions,ln_size,0.2095,0.0872,0.0164,193067,0.3553,0.0386,0.3804,0.02,"[0.039, 0.380]",False
+ln_sales_per_worker,M2_dimensions,ln_age,0.0332,0.044,0.4512,193067,0.3553,-0.053,0.1194,0.45,"[-0.053, 0.119]",False
+ln_sales_per_worker,M2_dimensions,b2b,0.0039,0.0008,0.0,193067,0.3553,0.0023,0.0055,< 0.001,"[0.002, 0.005]",False
+ln_va_per_worker,M1_overall,SCI_overall,0.0578,0.1705,0.7344,104282,0.3964,-0.2764,0.392,0.73,"[-0.276, 0.392]",False
+ln_va_per_worker,M1_overall,ln_size,0.1672,0.0547,0.0022,104282,0.3964,0.06,0.2744,0.002,"[0.060, 0.274]",False
+ln_va_per_worker,M1_overall,ln_age,-0.0175,0.0112,0.1175,104282,0.3964,-0.0395,0.0045,0.12,"[-0.040, 0.004]",False
+ln_va_per_worker,M1_overall,b2b,0.0038,0.0006,0.0,104282,0.3964,0.0026,0.005,< 0.001,"[0.003, 0.005]",False
+ln_va_per_worker,M2_dimensions,SCI_supplier,-0.1975,0.156,0.2055,90100,0.3737,-0.5033,0.1083,0.21,"[-0.503, 0.108]",False
+ln_va_per_worker,M2_dimensions,SCI_internal,0.0674,0.1075,0.5306,90100,0.3737,-0.1433,0.2781,0.53,"[-0.143, 0.278]",False
+ln_va_per_worker,M2_dimensions,SCI_customer,-0.0101,0.0302,0.7384,90100,0.3737,-0.0693,0.0491,0.74,"[-0.069, 0.049]",False
+ln_va_per_worker,M2_dimensions,SCI_digital,0.0444,0.0273,0.1041,90100,0.3737,-0.0091,0.0979,0.10,"[-0.009, 0.098]",False
+ln_va_per_worker,M2_dimensions,ln_size,0.1598,0.0533,0.0027,90100,0.3737,0.0553,0.2643,0.003,"[0.055, 0.264]",False
+ln_va_per_worker,M2_dimensions,ln_age,-0.0229,0.0112,0.0402,90100,0.3737,-0.0449,-0.0009,0.04,"[-0.045, -0.001]",False
+ln_va_per_worker,M2_dimensions,b2b,0.0045,0.0008,0.0,90100,0.3737,0.0029,0.0061,< 0.001,"[0.003, 0.006]",False

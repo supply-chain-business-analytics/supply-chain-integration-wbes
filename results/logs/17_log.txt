@@ -1,0 +1,35 @@
+Step 1: format p-values and confidence intervals
+  table3_regressions.csv                        rows=  34  suspect_SE=   0  -> table3_regressions_formatted.csv
+  table7_heterogeneity.csv                      rows=  88  suspect_SE=   0  -> table7_heterogeneity_formatted.csv
+  table10_productivity_robustness.csv           rows=  22  suspect_SE=   0  -> table10_productivity_robustness_formatted.csv
+  table17_quantile_regression.csv               rows=  72  suspect_SE=   0  -> table17_quantile_regression_formatted.csv
+  table19_alternative_measures.csv              rows= 110  suspect_SE=   0  -> table19_alternative_measures_formatted.csv
+  table22_weighted_quantile.csv                 rows=  24  suspect_SE=  24  -> table22_weighted_quantile_formatted.csv
+  table23_heterogeneity_multiple_testing.csv    rows=  88  suspect_SE=   0  -> table23_heterogeneity_multiple_testing_formatted.csv
+  table24_sequencing_tests.csv                  rows=  38  suspect_SE=   0  -> table24_sequencing_tests_formatted.csv
+
+Step 2: interaction terms found in table24 (for the equivalence test)
+     outcome             model group                      term     coef      se       p
+sales_growth Interaction model   All SCI_internal:SCI_supplier -0.02538 0.01494 0.08937
+sales_growth Interaction model   All SCI_internal:SCI_customer  0.00124 0.00735 0.86629
+sales_growth Interaction model   All  SCI_internal:SCI_digital -0.00314 0.00332 0.34407
+  emp_growth Interaction model   All SCI_internal:SCI_supplier -0.00352 0.00678 0.60324
+  emp_growth Interaction model   All SCI_internal:SCI_customer -0.00456 0.00529 0.38848
+  emp_growth Interaction model   All  SCI_internal:SCI_digital -0.00548 0.00484 0.25783
+
+Step 3: one-sided tests of H0 'complementarity >= delta'
+     outcome                      term     coef      se  delta      z  p_one_sided   p_fmt  upper_95_one_sided
+sales_growth SCI_internal:SCI_supplier -0.02538 0.01494   0.01 -2.368 8.938903e-03   0.009             -0.0008
+sales_growth SCI_internal:SCI_supplier -0.02538 0.01494   0.02 -3.037 1.192813e-03   0.001             -0.0008
+sales_growth SCI_internal:SCI_customer  0.00124 0.00735   0.01 -1.192 1.166626e-01    0.12              0.0133
+sales_growth SCI_internal:SCI_customer  0.00124 0.00735   0.02 -2.552 5.349473e-03   0.005              0.0133
+sales_growth  SCI_internal:SCI_digital -0.00314 0.00332   0.01 -3.958 3.781667e-05 < 0.001              0.0023
+sales_growth  SCI_internal:SCI_digital -0.00314 0.00332   0.02 -6.970 1.586065e-12 < 0.001              0.0023
+  emp_growth SCI_internal:SCI_supplier -0.00352 0.00678   0.01 -1.994 2.307055e-02    0.02              0.0076
+  emp_growth SCI_internal:SCI_supplier -0.00352 0.00678   0.02 -3.469 2.611739e-04 < 0.001              0.0076
+  emp_growth SCI_internal:SCI_customer -0.00456 0.00529   0.01 -2.752 2.958345e-03   0.003              0.0041
+  emp_growth SCI_internal:SCI_customer -0.00456 0.00529   0.02 -4.643 1.719243e-06 < 0.001              0.0041
+  emp_growth  SCI_internal:SCI_digital -0.00548 0.00484   0.01 -3.198 6.910890e-04 < 0.001              0.0025
+  emp_growth  SCI_internal:SCI_digital -0.00548 0.00484   0.02 -5.264 7.029993e-08 < 0.001              0.0025
+
+Done. Outputs in results/formatted/
