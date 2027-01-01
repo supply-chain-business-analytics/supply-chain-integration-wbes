@@ -42,7 +42,7 @@ Documentation: https://microdata.worldbank.org/index.php/catalog/enterprise_surv
 ## Repository structure
 | Folder | Contents |
 |---|---|
-| code/ | Analysis scripts 01-33 |
+| code/ | Analysis scripts 01-34 |
 | results/ | Aggregate tables (CSV) and codebook files |
 | results/formatted/ | Tables with confidence intervals and formatted p-values |
 | results/panel/ | Study 2, planned analysis |
@@ -91,6 +91,7 @@ python code/22_paper_figures.py
 python code/26_study3_figures.py
 python code/27_supplement_figure.py
 python code/32_extended_figures.py
+python code/34_methodology_figure.py
 ```
 Script 17 also formats the output of scripts 08, 09 and 12, so run those first, or use the result files already in `results/`. Script 21 needs script 19 in the same folder.
 
@@ -115,8 +116,9 @@ Script 17 also formats the output of scripts 08, 09 and 12, so run those first, 
 | 29 | study3/s14 | Supplement, Table S13 |
 | 30 | study3/s16-s20 | Supplement, Tables S11 and S15-S18 |
 | 31 | study3/s15 | Supplement, Table S21 |
-| 32 | figures/fig_design, fig8, fig7, figS3, figS2 | Figures 2, 7 and 8; Supplement, Figures S3 and S4 |
+| 32 | figures/fig8, fig7, figS3, figS2 (and fig_design, used up to v1.5.4) | Figures 7 and 8; Supplement, Figures S3 and S4 |
 | 33 | study3/s22-s24 | Supplement, Tables S8, S19 and S20 |
+| 34 | figures/fig_methodology | Figure 2 |
 
 ### Additional analyses not reported in the manuscript
 | Script | Analysis |
