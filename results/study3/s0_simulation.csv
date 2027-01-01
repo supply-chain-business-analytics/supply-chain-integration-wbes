@@ -1,0 +1,7 @@
+truth,pay_off_exists,joint_adoption,past_growth,later_growth
+neither,False,0.0125,0.03,0.02
+entry only,False,0.975,0.0325,0.0125
+pay-off only,True,0.015,0.3975,0.9275
+both,True,0.98,0.4075,0.9275
+"neither, unobserved quality",False,0.235,0.0325,0.0325
+"entry only, unobserved quality",False,0.995,0.02,0.0475
