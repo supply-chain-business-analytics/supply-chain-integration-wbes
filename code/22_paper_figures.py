@@ -1,4 +1,4 @@
-"""Figures 1-5 of the two-study manuscript. Reads aggregate results only. IEEE two-column width (7.16 in), vector PDF.
+"""Figures 1-5 of the manuscript. Reads aggregate results only. IEEE two-column width (7.16 in), vector PDF.
 Usage (from the repository root): python code/22_paper_figures.py [outdir]"""
 import sys, os
 import numpy as np, pandas as pd, matplotlib
@@ -43,14 +43,14 @@ save(f, "fig1_two_gateways")
 
 # ---------------- Fig 2: data ----------------
 f = plt.figure(figsize=(W, 2.75))
-a = f.add_axes([.07, .33, .27, .55]); m = f.add_axes([.07, .11, .27, .20])
-sets = [((1,0,0), 5215), ((0,1,0), 2948), ((0,0,1), 6260), ((1,1,0), 2209), ((0,1,1), 2362), ((1,1,1), 1857)]
-for i, (s, n_) in enumerate(sets):
-    c = B if sum(s) > 1 else "#B9C4CE"; a.bar(i, n_, color=c, width=.68); a.text(i, n_+120, f"{n_:,}", ha="center", fontsize=6)
-    on = [2-j for j in range(3) if s[j]]; m.scatter([i]*3, [2, 1, 0], s=16, color="#E3E3E3", zorder=1); m.scatter([i]*len(on), on, s=16, color=c if sum(s) > 1 else G, zorder=3)
-    if len(on) > 1: m.plot([i, i], [min(on), max(on)], color=c, lw=1.3, zorder=2)
-a.set(xlim=(-.6, 5.6), ylim=(0, 7100), xticks=[]); a.set_yticks([0, 2000, 4000, 6000]); a.set_yticklabels(["0", "2,000", "4,000", "6,000"]); a.set_ylabel("Firms"); a.spines["bottom"].set_visible(False); lab(a, "a", "India panel: interviews")
-m.set(xlim=(-.6, 5.6), ylim=(-.6, 2.6), xticks=[]); m.set_yticks([2, 1, 0]); m.set_yticklabels(["2014", "2022", "2025"]); m.tick_params(length=0); [s.set_visible(False) for s in m.spines.values()]
+a = f.add_axes([.07, .13, .27, .75])      # interview histories on the real time axis
+hist = [((1,0,0), 5215), ((0,1,0), 2948), ((0,0,1), 6260), ((1,1,0), 2209), ((0,1,1), 2362), ((1,1,1), 1857)]; yrs = [2014, 2022, 2025]
+for y, (s, n_) in zip([5.3, 4.4, 3.5, 2.2, 1.3, .4], hist):
+    on = [t for t, k in zip(yrs, s) if k]; c = B if len(on) > 1 else G; w_ = 9 * n_ / 6260
+    if len(on) > 1: a.plot([on[0], on[-1]], [y, y], color=c, lw=w_, alpha=.28, solid_capstyle="butt")
+    a.plot([2014, 2025], [y, y], color="#DDDDDD", lw=.5, zorder=0); a.plot(on, [y]*len(on), "o", color=c, ms=4.2, mec="white", mew=.5); a.text(2026, y, f"{n_:,}", va="center", color=c, weight="bold" if len(on) > 1 else "normal", fontsize=7.5)
+a.text(2013.4, 2.82, "Followed over time: 6,428 firms", color=B, fontsize=7.5, va="center"); a.text(2013.4, 5.92, "Interviewed once: 14,423 firms", color=G, fontsize=7.5, va="center")
+a.set(xlim=(2013.4, 2028.6), ylim=(-.2, 6.2), yticks=[], xticks=yrs); a.set_xticklabels(["2014", "2022", "2025"]); a.spines["left"].set_visible(False); a.spines["bottom"].set_bounds(2014, 2025); lab(a, "a", "India panel: interviews")
 a = f.add_axes([.425, .13, .20, .75]); yr = [0, 1, 2]
 S = [("Process innovation", [.630,.022,.026], O), ("Website", [.531,.604,.418], T), ("Product innovation", [.449,.041,.046], O), ("Quality certification", [.449,.268,.170], B), ("Formal training", [.427,.135,.081], B), ("Exporter", [.156,.136,.070], T), ("Foreign licence", [.102,.110,.039], T)]
 mk = ["o", "s", "^", "o", "s", "^", "D"]

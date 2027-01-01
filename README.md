@@ -1,25 +1,28 @@
-# Not a Gateway: Internal Capability, Supply Chain Linkages and Firm Growth Across 181 Economies and an Indian Panel
+# The Gateway Error in Supply Chain Linkages: A Business Analytics Study of Internal Capability and Firm Growth Across 181 Economies
 
 Replication code and aggregate outputs for the manuscript by **Waheduz Zaman** (United Group, Dhaka, Bangladesh) and **Md Abu Sufian** (University of East London, UK).
 
-Releases up to v1.3.0 accompany an earlier version of the manuscript, "When Does Supply Chain Integration Pay Off?". All of its analyses remain in this repository.
+Releases up to v1.3.0 accompany an earlier version of the manuscript, "When Does Supply Chain Integration Pay Off?". Release v1.4.0 accompanies a two-study version, "Not a Gateway". All earlier analyses remain in this repository.
 
 ## Overview
 Is internal capability the *gateway* to supply chain linkages? In other words, do foreign inputs, supplier credit, licensed technology and exporting pay off mainly for firms that are already capable?
 
 - **Study 1:** 292,314 establishments in 181 economies (World Bank Enterprise Surveys, 2006-2026). Survey-weighted fixed-effects regressions, interactions and one-sided equivalence tests.
 - **Study 2:** Indian firms interviewed in 2014, 2022 and 2025 (6,428 firms interviewed more than once). Growth, complementarity and sequencing tests.
+- **Study 3:** panels from 130 other economies (40,637 firm-periods, 2003-2026). Three predictions drawn from Study 2, tested with a plan and script fixed in advance, and benchmarked against common tests, rival theories, the closest earlier study and prediction in left-out economies.
 
 ## Key findings
-- Internal capability is associated with growth in both studies and precedes it in the panel.
-- It does not act as a gateway. Meaningful complementarity with external linkages is ruled out in Study 1, and all four confirmatory interactions in Study 2 are equivalent to zero within 0.05 standard deviations. With survey weights, the Study 2 result for upstream linkage is inconclusive.
-- Evidence on sequence is mixed. Capability predicts later linkages when measured by certification and training only, but not with the full measure.
+- **Entry gateway:** in Study 3, certified and trained firms were more likely to start exporting (+0.9 points per standard deviation), using foreign inputs (+2.0) and licensing foreign technology (+2.2). In India this held for certification and training, but not for a broader measure.
+- **Pay-off gateway:** interactions of capability with linkage were within 0.05 standard deviations of zero in Studies 2 and 3. For upstream linkage in Study 3 they were small but positive.
+- **Gateway error:** of the economies in which capability and exporting go together, an estimated 86% (95% interval 72-100%) had no sizeable pay-off gateway, so inferring complementarity from joint adoption would usually be wrong.
+- **Not shown:** individual economies could rarely be classified (76 of 79 unresolved), and exporting predicted later capability more strongly than the reverse.
 
 The evidence is observational and does not establish causation.
 
 ## Analysis plan and departure from it
 - `19_panel_analysis.py` was committed on 31 December 2026 (commit bf97cee) before it was run on the panel. It was not registered with an independent registry. The Study 1 results were already known.
 - `21_process_innovation_correction.py` was added **after** the planned results. In the panel file, item h5 records management innovation in 2014 but process innovation from 2022. The script rebuilds the 2014 item from questions H.3, H.4a and H.4b and repeats the analysis with four measures of capability. The manuscript tables use the corrected measure.
+- `STUDY3_PLAN.md` and `25_study3_analysis.py` were committed on 1 January 2027 (commit f8e925f) before any relationship in the Study 3 panels was estimated. The results (commit fc41b3e) come from that script unchanged.
 
 ## Data (not included)
 The firm-level microdata are licensed by the World Bank and **cannot be redistributed**. They are free for registered researchers:
@@ -28,17 +31,19 @@ The firm-level microdata are licensed by the World Bank and **cannot be redistri
    - `WBES-Combined-Standardized-Surveys-Database-Global-Methodology_November_11_2026.dta`
    - `Firm Level Factor Ratios_November_11_2026.dta`
 3. Study 2: Data Portal, Microdata by Economy. Select India, Panel Data, 2025, and unzip the Stata file to `data/assets-download/WBES-Panel_India2025_Data/India_2014_2022_2025.dta`.
+4. Study 3: the same page, Panel Data, newest file for every other economy. Keep the downloaded `assets-download*.zip` files in `data/`; scripts 23 and 24 unpack and check them. The Pakistan file for 2007-2013-2022 could not be read in two downloads, so the 2007-2013 file was used. Income per person is downloaded from the World Bank by script 25.
 
 Documentation: https://microdata.worldbank.org/index.php/catalog/enterprise_surveys
 
 ## Repository structure
 | Folder | Contents |
 |---|---|
-| code/ | Analysis scripts 01-22 |
+| code/ | Analysis scripts 01-26 |
 | results/ | Aggregate tables (CSV) and codebook files |
 | results/formatted/ | Tables with confidence intervals and formatted p-values |
 | results/panel/ | Study 2, planned analysis |
 | results/panel_corrected/ | Study 2 with four capability measures (v0 planned, v1 corrected, v2 without process item, v3 certification and training only) |
+| results/study3/ | Study 3: data checks, simulation, results and log |
 | results/figures/ | Figures |
 | results/logs/ | Console output |
 
@@ -63,8 +68,16 @@ python code/18_panel_check.py "$PANEL"
 python code/19_panel_analysis.py "$PANEL"
 python code/21_process_innovation_correction.py "$PANEL"
 
-# Figures 1-5 (reads aggregate results only)
+# Study 3
+python code/23_study3_inventory.py
+python code/24_verify_downloads.py
+python code/25_study3_analysis.py sim
+python code/25_study3_analysis.py check
+python code/25_study3_analysis.py run
+
+# Figures 1-6 (read aggregate results only)
 python code/22_paper_figures.py
+python code/26_study3_figures.py
 ```
 Script 17 also formats the output of scripts 08, 09 and 12, so run those first, or use the result files already in `results/`. Script 21 needs script 19 in the same folder.
 
@@ -81,6 +94,9 @@ Script 17 also formats the output of scripts 08, 09 and 12, so run those first, 
 | 19 | panel/ | Study 2, planned analysis (Supplement) |
 | 21 | panel_corrected/ | Study 2 tables; Supplement |
 | 22 | figures/fig1-fig5 | Figures 1-5 |
+| 23, 24 | study3/inventory*, console | Study 3 data checks |
+| 25 | study3/s0-s9 | Study 3 tables; Supplement |
+| 26 | figures/fig6 | Figure 6 |
 
 ### Additional analyses not reported in the manuscript
 | Script | Analysis |
@@ -97,4 +113,4 @@ Script 17 also formats the output of scripts 08, 09 and 12, so run those first, 
 Code: MIT. Data: World Bank Enterprise Surveys terms of use.
 
 ## Citation
-Zaman, W., & Sufian, M. A. (2027). *Not a gateway: Internal capability, supply chain linkages and firm growth across 181 economies and an Indian panel* [Manuscript in preparation].
+Zaman, W., & Sufian, M. A. (2027). *The gateway error in supply chain linkages: A business analytics study of internal capability and firm growth across 181 economies* [Manuscript in preparation].
