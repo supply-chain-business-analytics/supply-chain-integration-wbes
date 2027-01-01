@@ -11,6 +11,11 @@ Is internal capability the *gateway* to supply chain linkages? In other words, d
 - **Study 2:** Indian firms interviewed in 2014, 2022 and 2025 (6,428 firms interviewed more than once). Growth, complementarity and sequencing tests.
 - **Study 3:** panels from 130 other economies (40,637 firm-periods, 2003-2026). Three predictions drawn from Study 2, tested with a plan and script fixed in advance, and benchmarked against common tests, rival theories, the closest earlier study and prediction in left-out economies.
 
+## Methodology
+![Methodology in five blocks: data, measures, models, gateway error and validation](results/figures/fig_methodology.png)
+
+**Overview of the methodology (Figure 2 of the manuscript).** (A) When firms were interviewed in the three studies. (B) Measures; coloured dots show the studies that used each one. (C) Models estimated within each economy, with Study 3 estimates for exporting and, for the pay-off, employment growth. (D) Estimated distribution of true effects across economies, and the gateway error rate beside the rate for all economies. (E) Validation: simulations, recovery of known error rates, size of the pay-off, and other thresholds and survey weights. Drawn by `code/34_methodology_figure.py` from aggregate results; also available as [PDF](results/figures/fig_methodology.pdf) and [SVG](results/figures/fig_methodology.svg).
+
 ## Key findings
 - **Entry gateway:** in Study 3, certified and trained firms were more likely to start exporting (+0.9 points per standard deviation), using foreign inputs (+2.0) and licensing foreign technology (+2.2). In India this held for certification and training, but not for a broader measure.
 - **Pay-off gateway:** capability raised the growth associated with linkage only modestly on average. Interactions were within 0.05 standard deviations of zero in Studies 2 and 3, which rules out large pay-offs but not small ones (0.05 is about 0.5 points of employment growth a year). For upstream linkage in Study 3 they were positive.
