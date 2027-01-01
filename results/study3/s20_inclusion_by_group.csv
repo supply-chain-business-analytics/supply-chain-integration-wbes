@@ -1,0 +1,113 @@
+study,outcome,by,group,included,n
+Study 1,sales_growth,region,1,0.4471956015425146,52382
+Study 1,sales_growth,region,2,0.5922614252725418,37242
+Study 1,sales_growth,region,3,0.6583658635078745,89148
+Study 1,sales_growth,region,4,0.5651597265097985,43731
+Study 1,sales_growth,region,5,0.6777455673161195,29666
+Study 1,sales_growth,region,6,0.8062997728578857,36541
+Study 1,sales_growth,region,7,0.9575471698113207,3604
+Study 1,sales_growth,szc,100+,0.6795352188794812,55510
+Study 1,sales_growth,szc,20-99,0.6433076532339993,94496
+Study 1,sales_growth,szc,<20,0.5921694489217726,140833
+Study 1,sales_growth,szc,nan,0.0006779661016949153,1475
+Study 1,sales_growth,sec,Basic Metals,0.9700413223140496,968
+Study 1,sales_growth,sec,Basic Metals & Metal Products,0.7980406932931424,1327
+Study 1,sales_growth,sec,Basic Metals/Fabricated Metals/Machinery & Equip.,0.8060747663551402,856
+Study 1,sales_growth,sec,Chemicals & Chemical Products,0.7149853085210578,5105
+Study 1,sales_growth,sec,"Chemicals, Plastics & Rubber",0.7321724709784412,1206
+Study 1,sales_growth,sec,Construction,0.7571157495256167,7378
+Study 1,sales_growth,sec,Electronics,0.6774193548387096,930
+Study 1,sales_growth,sec,Electronics & Communications Equip.,0.8087719298245614,1140
+Study 1,sales_growth,sec,Fabricated Metal Products,0.8118926758520667,6895
+Study 1,sales_growth,sec,Food,0.6740395809080326,23193
+Study 1,sales_growth,sec,Furniture,0.5096073517126148,1197
+Study 1,sales_growth,sec,Garments,0.6006062902614627,10556
+Study 1,sales_growth,sec,Hospitality & Tourism,0.5177865612648221,1265
+Study 1,sales_growth,sec,Hotels,0.8315228530436565,4879
+Study 1,sales_growth,sec,Hotels & Restaurants,0.295836376917458,1369
+Study 1,sales_growth,sec,IT & IT Services,0.45107858243451465,2596
+Study 1,sales_growth,sec,Leather Products,0.4660831509846827,914
+Study 1,sales_growth,sec,Machinery & Equipment,0.7848459616985846,6005
+Study 1,sales_growth,sec,Manufacturing,0.6017545105838897,28156
+Study 1,sales_growth,sec,Motor Vehicles,0.8600877192982456,2280
+Study 1,sales_growth,sec,Non-Metallic Mineral Products,0.6669127145229747,5419
+Study 1,sales_growth,sec,Other Manufacturing,0.7116072529912422,32428
+Study 1,sales_growth,sec,Other Services,0.5924299972048208,60819
+Study 1,sales_growth,sec,Professional Activities,0.8642699926632429,2726
+Study 1,sales_growth,sec,Rest of Universe,0.2439779005524862,4525
+Study 1,sales_growth,sec,Restaurants,0.847953216374269,1710
+Study 1,sales_growth,sec,Retail,0.5194236338830512,41779
+Study 1,sales_growth,sec,Rubber & Plastics Products,0.7365556978233034,3124
+Study 1,sales_growth,sec,Services,0.4971134764567923,11086
+Study 1,sales_growth,sec,Services of Motor Vehicles,0.05150753768844221,796
+Study 1,sales_growth,sec,Services of Motor Vehicles/Wholesale/Retail,0.7536041939711664,763
+Study 1,sales_growth,sec,Textiles,0.6434328033108255,4591
+Study 1,sales_growth,sec,Textiles & Garments,0.6977248104008668,2769
+Study 1,sales_growth,sec,Transport,0.6849015317286652,914
+Study 1,sales_growth,sec,"Transport, Storage, & Communications",0.3102836879432624,1128
+Study 1,sales_growth,sec,Wholesale,0.5151933701657458,4344
+Study 1,sales_growth,sec,Wholesale & Retail,0.6189801699716714,706
+Study 1,sales_growth,"economy, quantile",0.00,0.0,181
+Study 1,sales_growth,"economy, quantile",0.10,0.29295774647887324,181
+Study 1,sales_growth,"economy, quantile",0.25,0.4135962636222107,181
+Study 1,sales_growth,"economy, quantile",0.50,0.5872689938398358,181
+Study 1,sales_growth,"economy, quantile",0.75,0.7286544479213232,181
+Study 1,sales_growth,"economy, quantile",0.90,0.930635838150289,181
+Study 1,sales_growth,"economy, quantile",1.00,0.991701244813278,181
+Study 1,sales_growth,economy,none included,0.011049723756906077,181
+Study 1,emp_growth,region,1,0.49459738077965715,52382
+Study 1,emp_growth,region,2,0.6602223296278396,37242
+Study 1,emp_growth,region,3,0.7393547808139274,89148
+Study 1,emp_growth,region,4,0.6687475703734194,43731
+Study 1,emp_growth,region,5,0.7762421627452303,29666
+Study 1,emp_growth,region,6,0.8262499657918503,36541
+Study 1,emp_growth,region,7,0.9658712541620422,3604
+Study 1,emp_growth,szc,100+,0.739344262295082,55510
+Study 1,emp_growth,szc,20-99,0.7127074161869286,94496
+Study 1,emp_growth,szc,<20,0.6672086797838575,140833
+Study 1,emp_growth,szc,nan,0.0,1475
+Study 1,emp_growth,sec,Basic Metals,0.9783057851239669,968
+Study 1,emp_growth,sec,Basic Metals & Metal Products,0.8485305199698568,1327
+Study 1,emp_growth,sec,Basic Metals/Fabricated Metals/Machinery & Equip.,0.9369158878504673,856
+Study 1,emp_growth,sec,Chemicals & Chemical Products,0.7800195886385897,5105
+Study 1,emp_growth,sec,"Chemicals, Plastics & Rubber",0.8623548922056384,1206
+Study 1,emp_growth,sec,Construction,0.7934399566278124,7378
+Study 1,emp_growth,sec,Electronics,0.7139784946236559,930
+Study 1,emp_growth,sec,Electronics & Communications Equip.,0.8956140350877193,1140
+Study 1,emp_growth,sec,Fabricated Metal Products,0.8719361856417694,6895
+Study 1,emp_growth,sec,Food,0.7612210580778683,23193
+Study 1,emp_growth,sec,Furniture,0.6499582289055973,1197
+Study 1,emp_growth,sec,Garments,0.6732663887836302,10556
+Study 1,emp_growth,sec,Hospitality & Tourism,0.6379446640316205,1265
+Study 1,emp_growth,sec,Hotels,0.8936257429801189,4879
+Study 1,emp_growth,sec,Hotels & Restaurants,0.33820306793279764,1369
+Study 1,emp_growth,sec,IT & IT Services,0.4603235747303544,2596
+Study 1,emp_growth,sec,Leather Products,0.5185995623632386,914
+Study 1,emp_growth,sec,Machinery & Equipment,0.8461282264779351,6005
+Study 1,emp_growth,sec,Manufacturing,0.6935289103565847,28156
+Study 1,emp_growth,sec,Motor Vehicles,0.8934210526315789,2280
+Study 1,emp_growth,sec,Non-Metallic Mineral Products,0.7409116073076213,5419
+Study 1,emp_growth,sec,Other Manufacturing,0.7874676205748119,32428
+Study 1,emp_growth,sec,Other Services,0.6574261332807182,60819
+Study 1,emp_growth,sec,Professional Activities,0.9233308877476155,2726
+Study 1,emp_growth,sec,Rest of Universe,0.3188950276243094,4525
+Study 1,emp_growth,sec,Restaurants,0.8865497076023392,1710
+Study 1,emp_growth,sec,Retail,0.5794777280451902,41779
+Study 1,emp_growth,sec,Rubber & Plastics Products,0.8050576184379001,3124
+Study 1,emp_growth,sec,Services,0.5586325094714054,11086
+Study 1,emp_growth,sec,Services of Motor Vehicles,0.056532663316582916,796
+Study 1,emp_growth,sec,Services of Motor Vehicles/Wholesale/Retail,0.9200524246395806,763
+Study 1,emp_growth,sec,Textiles,0.714441298192115,4591
+Study 1,emp_growth,sec,Textiles & Garments,0.8634886240520043,2769
+Study 1,emp_growth,sec,Transport,0.7177242888402626,914
+Study 1,emp_growth,sec,"Transport, Storage, & Communications",0.38120567375886527,1128
+Study 1,emp_growth,sec,Wholesale,0.5271639042357275,4344
+Study 1,emp_growth,sec,Wholesale & Retail,0.7747875354107648,706
+Study 1,emp_growth,"economy, quantile",0.00,0.0,181
+Study 1,emp_growth,"economy, quantile",0.10,0.35351089588377727,181
+Study 1,emp_growth,"economy, quantile",0.25,0.49,181
+Study 1,emp_growth,"economy, quantile",0.50,0.6831683168316832,181
+Study 1,emp_growth,"economy, quantile",0.75,0.8494983277591973,181
+Study 1,emp_growth,"economy, quantile",0.90,0.9607843137254902,181
+Study 1,emp_growth,"economy, quantile",1.00,0.991701244813278,181
+Study 1,emp_growth,economy,none included,0.011049723756906077,181

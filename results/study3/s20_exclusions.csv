@@ -1,0 +1,61 @@
+study,outcome,step,remaining,dropped,not_asked,no_answer
+Study 1,sales_growth,available,292314,0,0,0
+Study 1,sales_growth,growth,236933,55381,475,54906
+Study 1,sales_growth,internal capability,198450,38483,34670,3813
+Study 1,sales_growth,upstream linkage,184631,13819,5242,8577
+Study 1,sales_growth,export linkage,184087,544,0,544
+Study 1,sales_growth,digital adoption,183955,132,0,132
+Study 1,sales_growth,controls and weight,181909,2046,0,2046
+Study 1,emp_growth,available,292314,0,0,0
+Study 1,emp_growth,growth,269614,22700,0,22700
+Study 1,emp_growth,internal capability,224479,45135,40040,5095
+Study 1,emp_growth,upstream linkage,205830,18649,6343,12306
+Study 1,emp_growth,export linkage,204925,905,0,905
+Study 1,emp_growth,digital adoption,204762,163,0,163
+Study 1,emp_growth,controls and weight,202354,2408,0,2408
+Study 2,emp,available,8285,0,0,0
+Study 2,emp,growth,8233,52,0,52
+Study 2,emp,internal capability,8228,5,0,5
+Study 2,emp,upstream linkage,7143,1085,327,758
+Study 2,emp,export linkage,7142,1,0,1
+Study 2,emp,website,7136,6,0,6
+Study 2,emp,controls,7129,7,0,7
+Study 2,sal,available,8285,0,0,0
+Study 2,sal,growth,8088,197,0,197
+Study 2,sal,internal capability,8083,5,0,5
+Study 2,sal,upstream linkage,7071,1012,308,704
+Study 2,sal,export linkage,7070,1,0,1
+Study 2,sal,website,7064,6,0,6
+Study 2,sal,controls,7041,23,0,23
+Study 3,g_emp UP,available,40637,0,0,0
+Study 3,g_emp UP,growth,39253,1384,756,628
+Study 3,g_emp UP,internal capability,31905,7348,4083,3265
+Study 3,g_emp UP,linkage,27232,4673,2145,2528
+Study 3,g_emp UP,controls,27232,0,0,0
+Study 3,g_sal UP,available,40637,0,0,0
+Study 3,g_sal UP,growth,32789,7848,922,6926
+Study 3,g_sal UP,internal capability,26902,5887,3230,2657
+Study 3,g_sal UP,linkage,23205,3697,1724,1973
+Study 3,g_sal UP,controls,23162,43,0,43
+Study 3,g_emp DOWN,available,40637,0,0,0
+Study 3,g_emp DOWN,growth,39253,1384,756,628
+Study 3,g_emp DOWN,internal capability,31905,7348,4083,3265
+Study 3,g_emp DOWN,linkage,31295,610,350,260
+Study 3,g_emp DOWN,controls,31295,0,0,0
+Study 3,g_sal DOWN,available,40637,0,0,0
+Study 3,g_sal DOWN,growth,32789,7848,922,6926
+Study 3,g_sal DOWN,internal capability,26902,5887,3230,2657
+Study 3,g_sal DOWN,linkage,26437,465,304,161
+Study 3,g_sal DOWN,controls,26372,65,0,65
+Study 3,start exporting,available,28472,0,0,0
+Study 3,start exporting,linkage at next interview,28089,383,46,337
+Study 3,start exporting,internal capability,22416,5673,3353,2320
+Study 3,start exporting,controls,22275,141,0,141
+Study 3,start foreign inputs,available,10964,0,0,0
+Study 3,start foreign inputs,linkage at next interview,10133,831,105,726
+Study 3,start foreign inputs,internal capability,9406,727,379,348
+Study 3,start foreign inputs,controls,9365,41,0,41
+Study 3,start foreign licence,available,23148,0,0,0
+Study 3,start foreign licence,linkage at next interview,21929,1219,101,1118
+Study 3,start foreign licence,internal capability,20203,1726,1034,692
+Study 3,start foreign licence,controls,20005,198,0,198
