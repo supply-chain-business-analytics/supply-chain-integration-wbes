@@ -17,6 +17,7 @@ Is internal capability the *gateway* to supply chain linkages? In other words, d
 - **Capability and growth:** the association reflects differences between firms. It was no longer visible in Study 3 when firms were compared with themselves.
 - **Gateway error:** of the economies in which capability and exporting go together, an estimated 86% (95% interval 72-100%) had no sizeable pay-off gateway, so inferring complementarity from joint adoption would usually be wrong.
 - **Limits found in later checks:** for upstream linkage and employment growth, the rate fell to 56% (43-73%) when interactions above 0.03 counted as sizeable. In India, survey-weighted estimates left room for a modest pay-off gateway, so the unweighted result describes the interviewed firms.
+- **With survey weights (Study 3):** the gateway error rate for exporting and employment growth was 65% (46-92%), against 81% (68-100%) for the same firms without weights, so the criterion set in advance was no longer met. The entry gateway remained clear only for foreign licences.
 - **Not shown:** individual economies could rarely be classified (76 of 79 unresolved), and exporting predicted later capability more strongly than the reverse.
 
 The evidence is observational and does not establish causation.
@@ -25,7 +26,7 @@ The evidence is observational and does not establish causation.
 - `19_panel_analysis.py` was committed on 31 December 2026 (commit bf97cee) before it was run on the panel. It was not registered with an independent registry. The Study 1 results were already known.
 - `21_process_innovation_correction.py` was added **after** the planned results. In the panel file, item h5 records management innovation in 2014 but process innovation from 2022. The script rebuilds the 2014 item from questions H.3, H.4a and H.4b and repeats the analysis with four measures of capability. The manuscript tables use the corrected measure.
 - `STUDY3_PLAN.md` and `25_study3_analysis.py` were committed on 1 January 2027 (commit f8e925f) before any relationship in the Study 3 panels was estimated. The results (commit fc41b3e) come from that script unchanged.
-- `28_referee_checks.py` was added **after** the Study 3 results were known and is exploratory. It repeats the gateway error rate under other thresholds, estimates entry and pay-off jointly, and examines why survey weights change one Study 2 estimate. `29_error_benchmark.py`, also exploratory, compares the gateway error rate with the share of all economies that lack a sizeable pay-off gateway. `30_extended_checks.py` (original units, narrower equivalence bounds, single linkage items, firm fixed effects, missing data) and `31_estimator_validation.py` (simulations with a known error rate) were added later still and are also exploratory.
+- `28_referee_checks.py` was added **after** the Study 3 results were known and is exploratory. It repeats the gateway error rate under other thresholds, estimates entry and pay-off jointly, and examines why survey weights change one Study 2 estimate. `29_error_benchmark.py`, also exploratory, compares the gateway error rate with the share of all economies that lack a sizeable pay-off gateway. `30_extended_checks.py` (original units, narrower equivalence bounds, single linkage items, firm fixed effects, missing data) and `31_estimator_validation.py` (simulations with a known error rate) were added later still and are also exploratory. So was `33_final_checks.py` (firms that choose by their own return, survey weights in Study 3, nonlinear moderation).
 
 ## Data (not included)
 The firm-level microdata are licensed by the World Bank and **cannot be redistributed**. They are free for registered researchers:
@@ -41,7 +42,7 @@ Documentation: https://microdata.worldbank.org/index.php/catalog/enterprise_surv
 ## Repository structure
 | Folder | Contents |
 |---|---|
-| code/ | Analysis scripts 01-32 |
+| code/ | Analysis scripts 01-33 |
 | results/ | Aggregate tables (CSV) and codebook files |
 | results/formatted/ | Tables with confidence intervals and formatted p-values |
 | results/panel/ | Study 2, planned analysis |
@@ -83,6 +84,7 @@ python code/28_referee_checks.py
 python code/29_error_benchmark.py
 python code/30_extended_checks.py          # also needs data/wbes_model.parquet from scripts 02-04
 python code/31_estimator_validation.py     # about 15 minutes
+python code/33_final_checks.py
 
 # Figures (read aggregate results only)
 python code/22_paper_figures.py
@@ -109,11 +111,12 @@ Script 17 also formats the output of scripts 08, 09 and 12, so run those first, 
 | 25 | study3/s0-s9 | Study 3 tables; Supplement |
 | 26 | figures/fig6 | Figure 6 |
 | 27 | figures/figS1 | Supplement, Figure S2 |
-| 28 | study3/s10-s13 | Supplement, Tables S6, S11 and S13 |
-| 29 | study3/s14 | Supplement, Table S12 |
-| 30 | study3/s16-s20 | Supplement, Tables S10 and S14-S17 |
-| 31 | study3/s15 | Supplement, Table S18 |
+| 28 | study3/s10-s13 | Supplement, Tables S6, S12 and S14 |
+| 29 | study3/s14 | Supplement, Table S13 |
+| 30 | study3/s16-s20 | Supplement, Tables S11 and S15-S18 |
+| 31 | study3/s15 | Supplement, Table S21 |
 | 32 | figures/fig_design, fig8, fig7, figS3, figS2 | Figures 2, 7 and 8; Supplement, Figures S3 and S4 |
+| 33 | study3/s22-s24 | Supplement, Tables S8, S19 and S20 |
 
 ### Additional analyses not reported in the manuscript
 | Script | Analysis |

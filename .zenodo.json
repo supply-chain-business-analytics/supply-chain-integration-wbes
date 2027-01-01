@@ -1,7 +1,7 @@
 {
   "title": "Replication code for: The Gateway Error in Supply Chain Linkages: A Business Analytics Study of Internal Capability and Firm Growth Across 181 Economies",
   "upload_type": "software",
-  "description": "Python scripts (01-32) and aggregate outputs for a three-study test of whether internal capability is the gateway to supply chain linkages. Study 1 uses the World Bank Enterprise Surveys combined database (292,314 establishments, 181 economies, 2006-2026). Study 2 uses the India panel (2014, 2022, 2025). Study 3 uses panels from 130 other economies, with a plan and script committed before any relationship was estimated. Analyses from earlier versions of the manuscript are retained. The licensed microdata are not included and must be obtained from https://www.enterprisesurveys.org.",
+  "description": "Python scripts (01-33) and aggregate outputs for a three-study test of whether internal capability is the gateway to supply chain linkages. Study 1 uses the World Bank Enterprise Surveys combined database (292,314 establishments, 181 economies, 2006-2026). Study 2 uses the India panel (2014, 2022, 2025). Study 3 uses panels from 130 other economies, with a plan and script committed before any relationship was estimated. Analyses from earlier versions of the manuscript are retained. The licensed microdata are not included and must be obtained from https://www.enterprisesurveys.org.",
   "creators": [
     {
       "name": "Zaman, Waheduz",
