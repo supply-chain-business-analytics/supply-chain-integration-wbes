@@ -24,7 +24,7 @@ The evidence is observational and does not establish causation.
 - `19_panel_analysis.py` was committed on 31 December 2026 (commit bf97cee) before it was run on the panel. It was not registered with an independent registry. The Study 1 results were already known.
 - `21_process_innovation_correction.py` was added **after** the planned results. In the panel file, item h5 records management innovation in 2014 but process innovation from 2022. The script rebuilds the 2014 item from questions H.3, H.4a and H.4b and repeats the analysis with four measures of capability. The manuscript tables use the corrected measure.
 - `STUDY3_PLAN.md` and `25_study3_analysis.py` were committed on 1 January 2027 (commit f8e925f) before any relationship in the Study 3 panels was estimated. The results (commit fc41b3e) come from that script unchanged.
-- `28_referee_checks.py` was added **after** the Study 3 results were known and is exploratory. It repeats the gateway error rate under other thresholds, estimates entry and pay-off jointly, and examines why survey weights change one Study 2 estimate.
+- `28_referee_checks.py` was added **after** the Study 3 results were known and is exploratory. It repeats the gateway error rate under other thresholds, estimates entry and pay-off jointly, and examines why survey weights change one Study 2 estimate. `29_error_benchmark.py`, also exploratory, compares the gateway error rate with the share of all economies that lack a sizeable pay-off gateway.
 
 ## Data (not included)
 The firm-level microdata are licensed by the World Bank and **cannot be redistributed**. They are free for registered researchers:
@@ -40,7 +40,7 @@ Documentation: https://microdata.worldbank.org/index.php/catalog/enterprise_surv
 ## Repository structure
 | Folder | Contents |
 |---|---|
-| code/ | Analysis scripts 01-28 |
+| code/ | Analysis scripts 01-29 |
 | results/ | Aggregate tables (CSV) and codebook files |
 | results/formatted/ | Tables with confidence intervals and formatted p-values |
 | results/panel/ | Study 2, planned analysis |
@@ -79,6 +79,7 @@ python code/25_study3_analysis.py run
 
 # Exploratory checks (need the outputs of script 25 and the India panel)
 python code/28_referee_checks.py
+python code/29_error_benchmark.py
 
 # Figures 1-6 and S1 (read aggregate results only)
 python code/22_paper_figures.py
@@ -104,7 +105,8 @@ Script 17 also formats the output of scripts 08, 09 and 12, so run those first, 
 | 25 | study3/s0-s9 | Study 3 tables; Supplement |
 | 26 | figures/fig6 | Figure 6 |
 | 27 | figures/figS1 | Supplement, Figure S1 |
-| 28 | study3/s10-s13 | Supplement, Tables S6, S10 and S11 |
+| 28 | study3/s10-s13 | Supplement, Tables S6, S10 and S12 |
+| 29 | study3/s14 | Supplement, Table S11 |
 
 ### Additional analyses not reported in the manuscript
 | Script | Analysis |
